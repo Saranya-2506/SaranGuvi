@@ -1,0 +1,501 @@
+student_id,student_name,age,gender,email,phone,enrollment_year,course_batch,city,graduation_year
+297,Nicholas Sangha,26,female,vedhikagour@example.com,03297118905,2023,AIML,Thoothukudi,2025
+222,Ganga Manda,20,female,jagvi92@example.org,4180330777,2024,DATA SCIENCE,Delhi,2029
+494,Neelima Sundaram,18,female,gkant@example.net,4474826589,2022,TESTING,Mango,2027
+281,Nilima Gill,21,male,kashishnatt@example.com,+919580226520,2024,DATA SCIENCE,Ambattur,2027
+381,Vrishti Doshi,26,other,ishwargola@example.org,+918094546175,2022,AI,Pune,2029
+87,Anay Dasgupta,30,female,harita30@example.net,0276346181,2020,DATA SCIENCE,Phusro,2029
+483,Dhruv Sahni,24,other,nakul86@example.net,03810976534,2022,AI,Phusro,2025
+389,Xiti Deol,27,other,kabirchoudhry@example.org,08552975393,2024,AIML,Jehanabad,2026
+425,Vedhika Dutta,30,other,lohitsom@example.net,8964538984,2024,AI,Chinsurah,2025
+55,Chaman Dhaliwal,21,male,indali97@example.org,5542053667,2025,AIML,Motihari,2029
+141,Kashish Bhatnagar,19,other,brahmbhattamrita@example.net,0746266058,2024,TESTING,Phagwara,2025
+444,Ati Nayar,28,female,hayreyashodhara@example.org,05766399695,2022,AIML,Bhiwandi,2028
+59,Veda Ratti,20,male,sarmakritika@example.net,+910144302564,2023,TESTING,Kota,2026
+48,Lopa Murthy,22,other,chatresh30@example.org,09356898220,2020,AIML,Nagaon,2027
+85,Gavin Krishnan,22,other,turvigarg@example.net,+917572708880,2021,CLOUDCOMPUTING,Agartala,2025
+485,Atharv Lad,28,male,nidrakala@example.org,07440663021,2024,TESTING,Allahabad,2026
+408,Dev Kapadia,24,female,hbasu@example.net,3767108047,2025,AIML,Aizawl,2029
+368,Omkaar Walla,28,female,bachittar92@example.org,1172800800,2025,CLOUDCOMPUTING,Thoothukudi,2028
+438,Mugdha Purohit,21,other,nathanhayer@example.com,+912784888047,2023,DATA SCIENCE,Medininagar,2025
+383,Gauri Dara,18,female,arya27@example.org,01947827463,2024,CLOUDCOMPUTING,Shimoga,2027
+442,Aadhya Kapoor,29,female,bedichakrika@example.org,+911582952708,2024,DATA SCIENCE,Anantapuram,2029
+439,Upadhriti Chowdhury,21,female,amarapandya@example.com,+919319504919,2020,AIML,Jamalpur,2025
+445,Zaitra Bansal,22,female,jason98@example.org,6370630680,2020,CLOUDCOMPUTING,Hubli–Dharwad,2029
+160,Qasim Nazareth,21,other,gaurang69@example.org,00097251670,2020,DATA SCIENCE,Dhule,2025
+424,Bhavika Mohan,18,female,yatan88@example.org,4008480491,2023,TESTING,Berhampur,2029
+155,Advaith Ram,23,female,shivani43@example.org,+910965372966,2023,CLOUDCOMPUTING,Barasat,2025
+434,Shivani Mishra,30,male,bdyal@example.org,3634337622,2020,CLOUDCOMPUTING,Hubli–Dharwad,2028
+153,Dalaja Chad,19,female,maniaarna@example.net,01841500496,2021,TESTING,Amravati,2026
+324,Nakul Natt,24,male,bhatnagargauri@example.net,5111734940,2023,AIML,Barasat,2029
+357,Zehaan Dugal,29,female,thamanyoshita@example.org,+919150829508,2025,AIML,Moradabad,2026
+163,Saksham Dada,20,female,ekanshwagle@example.net,01168666912,2020,AI,Barasat,2029
+170,Joshua Kata,24,other,tpatla@example.org,7681371072,2024,CLOUDCOMPUTING,Machilipatnam,2025
+1,Falak Chahal,27,female,merchantbhavika@example.net,+911761328644,2024,DATA SCIENCE,Akola,2026
+96,Samar Puri,28,male,babuwarinder@example.org,4291610349,2022,AIML,Faridabad,2025
+18,Netra Palla,27,male,yadavagastya@example.org,3343384366,2023,DATA SCIENCE,Ozhukarai,2027
+459,Ekansh Anne,24,female,brahmbhattgirish@example.net,+913863389784,2022,DATA SCIENCE,Etawah,2029
+47,Wyatt Sengupta,30,female,vyanjana13@example.org,7937618672,2024,TESTING,Jamalpur,2027
+388,Faras Tata,30,female,yauvanipillay@example.com,8203369327,2020,CLOUDCOMPUTING,Panvel,2025
+62,Frado Balasubramanian,22,other,jackson62@example.org,+911446690464,2021,AIML,Varanasi,2026
+499,Qarin Mammen,19,male,fradomanne@example.com,6426712651,2023,AIML,Kumbakonam,2026
+125,Pratyush Misra,19,other,aayushtank@example.org,5052013996,2025,AI,Uluberia,2027
+259,Krish Vala,27,male,olata@example.com,08879842301,2021,TESTING,Bhopal,2029
+105,Yagnesh Gera,20,female,gaurangipradhan@example.net,+919887519150,2024,DATA SCIENCE,Bharatpur,2027
+430,Ikshita Venkatesh,19,other,dakshesh07@example.org,7082212509,2025,AI,Satara,2029
+245,Lakshit Choudhary,28,male,pradhanraagini@example.net,+912538159244,2024,CLOUDCOMPUTING,Guna,2029
+35,Faras Thakur,21,female,ymerchant@example.com,+913079757535,2022,TESTING,Bilaspur,2029
+90,Arunima Johal,18,female,girikvirk@example.org,0540455166,2023,TESTING,Rampur,2028
+115,Bhavna Ganguly,29,female,lajita46@example.com,0194970875,2022,CLOUDCOMPUTING,Shahjahanpur,2025
+287,Anita Nagy,24,other,neelsandal@example.com,6614234474,2023,TESTING,Vellore,2029
+103,Praneel Kar,18,other,harrison49@example.com,7961939970,2021,DATA SCIENCE,Mangalore,2028
+233,Omisha More,30,male,radha55@example.org,06440435548,2022,DATA SCIENCE,Pune,2029
+307,Vasudha Naidu,30,male,parsaekalinga@example.com,5672201290,2022,AIML,Delhi,2029
+83,Kala Natt,27,female,waliindali@example.net,06725455462,2025,CLOUDCOMPUTING,Nanded,2026
+405,Bakhshi Mahajan,30,male,gauri85@example.net,+915472232743,2020,DATA SCIENCE,Bikaner,2025
+143,Netra Zachariah,19,male,balakrishnanyadavi@example.com,07424803654,2023,AIML,Kharagpur,2029
+188,Tristan Devan,22,male,suhanijha@example.com,+916642075531,2023,AI,Karnal,2025
+149,Nicholas Kota,26,other,robert98@example.net,06414584162,2021,DATA SCIENCE,Alwar,2028
+215,Nachiket Sandhu,24,other,maanavdua@example.com,06535029980,2021,AI,Srikakulam,2025
+317,Pallavi Lal,21,other,onori@example.org,+918547440043,2023,DATA SCIENCE,Mumbai,2026
+112,Ethan Mohanty,30,male,nakshgara@example.org,+919735976840,2023,CLOUDCOMPUTING,Durg,2026
+79,Omya Uppal,22,male,pchawla@example.com,+919384999109,2025,DATA SCIENCE,Shimoga,2026
+223,Sarthak Merchant,20,other,kadakiafitan@example.org,04764844663,2020,TESTING,Panipat,2027
+220,Thomas Parekh,29,female,sudiksha76@example.com,07439852360,2020,DATA SCIENCE,Navi Mumbai,2028
+6,Tamanna Arora,30,female,zilmilmukhopadhyay@example.com,1867330893,2025,AIML,Tumkur,2028
+221,Gaurang Padmanabhan,23,female,suleekani@example.org,6820079370,2024,AI,Jorhat,2026
+19,Timothy Lanka,30,male,pvarughese@example.com,07251175502,2021,AI,Pimpri-Chinchwad,2029
+44,Hemangini More,18,male,wrandhawa@example.org,+916623982244,2025,AIML,Faridabad,2026
+344,Lila Chand,22,female,guneet82@example.com,4459311521,2024,DATA SCIENCE,Bathinda,2027
+464,Kala Dutta,29,male,shauryatoor@example.net,+915197677034,2025,TESTING,Bongaigaon,2027
+111,Lekha Kant,20,other,zgulati@example.com,+917379679498,2022,CLOUDCOMPUTING,Hapur,2028
+253,Hiral Pandey,28,other,fkannan@example.net,05192512709,2020,CLOUDCOMPUTING,Aurangabad,2028
+258,Dayita Chhabra,18,other,charvirama@example.org,+911753423515,2020,AI,Moradabad,2029
+489,Chasmum Bawa,21,other,dubeyavi@example.com,06716224754,2020,AI,Arrah,2029
+498,Yamini Bhandari,21,male,rudramalhotra@example.com,01782017987,2025,DATA SCIENCE,Bhavnagar,2027
+367,Sneha Merchant,30,other,zinaliyengar@example.com,04122182506,2021,CLOUDCOMPUTING,Gandhidham,2027
+194,Bina Raju,30,other,ebajwa@example.net,+919739098345,2024,CLOUDCOMPUTING,Rajahmundry,2029
+208,Faris Bora,19,male,omchasmum@example.org,+912077227588,2022,TESTING,Chandrapur,2025
+32,Tristan More,25,female,andrew65@example.net,4435080276,2023,AI,Nagercoil,2028
+224,Girindra Kibe,20,male,nkala@example.net,05402066245,2020,CLOUDCOMPUTING,Jehanabad,2029
+227,Hemal Bhalla,30,other,nimratchana@example.com,+917798952124,2021,AI,Bilaspur,2027
+347,Urmi Jha,29,other,suramitesh@example.net,00346492163,2024,CLOUDCOMPUTING,Amritsar,2025
+24,Ekaraj Basu,26,female,bmurthy@example.com,07917076352,2022,AIML,Dindigul,2027
+500,Nihal Bains,22,other,yparmer@example.org,+912715340307,2025,AIML,Mysore,2025
+64,Vidhi Mand,22,female,charvi68@example.org,09520323576,2020,AIML,Kharagpur,2027
+401,Chakradev Pall,25,female,ydhillon@example.net,+917437380417,2025,AIML,Siliguri,2027
+8,Priya Oza,27,other,andrewkumar@example.com,06743262648,2021,AI,Guwahati,2029
+26,Bakhshi Bhagat,26,male,bishakhabadami@example.net,1730090033,2023,CLOUDCOMPUTING,Hospet,2029
+201,Pavani Palla,28,female,gollariya@example.net,07911395440,2021,AIML,Tirupati,2029
+331,Veda Vala,27,other,chhabranihal@example.com,+912903449455,2023,CLOUDCOMPUTING,Davanagere,2028
+134,Wridesh Virk,28,female,kapurchasmum@example.com,8609184370,2021,CLOUDCOMPUTING,Ulhasnagar,2025
+366,Utkarsh Mann,22,male,murthyhemal@example.net,+915899965675,2022,DATA SCIENCE,Tenali,2026
+482,Daksha Kota,28,male,eiravatisawhney@example.org,9784648817,2023,CLOUDCOMPUTING,Ranchi,2028
+234,Sara Balasubramanian,26,male,mitalihalder@example.com,6405890769,2025,DATA SCIENCE,Gwalior,2026
+413,Kabir Pathak,27,other,chandreshbose@example.net,3654633358,2024,DATA SCIENCE,Arrah,2025
+387,Jai Banik,18,male,tarak29@example.org,+919027335730,2022,TESTING,Rohtak,2025
+495,Samaksh Narain,26,female,oakdevika@example.org,05797297337,2023,CLOUDCOMPUTING,Davanagere,2025
+313,Amaira Roy,19,male,nkibe@example.net,9876128356,2020,DATA SCIENCE,Anand,2029
+345,Ishaan Sampath,19,male,tghosh@example.org,+912427866734,2023,AIML,Coimbatore,2025
+397,Ria Ramakrishnan,24,female,vsarin@example.org,+910285021121,2022,AI,Shivpuri,2026
+172,Chanakya Prabhakar,27,male,odar@example.com,2536301852,2021,CLOUDCOMPUTING,Anand,2029
+86,Daniel Hans,22,female,abha05@example.org,01675408688,2021,AI,Vijayanagaram,2027
+54,Rachita Shah,24,other,guneetswamy@example.net,+918449911370,2025,TESTING,Pudukkottai,2027
+262,Nirja Dada,21,male,ode@example.com,+917994013538,2020,AIML,Patna,2025
+189,Hema Divan,22,other,kamya65@example.com,+910246098770,2025,AI,North Dumdum,2027
+110,Praneel Raju,28,female,kevin45@example.com,03849939108,2023,DATA SCIENCE,Tadipatri,2025
+277,Balendra Nagarajan,19,male,deepa88@example.net,0190344781,2025,AIML,Belgaum,2029
+29,Divya Palla,19,other,jjaggi@example.org,4404952194,2024,DATA SCIENCE,Thoothukudi,2025
+284,Wridesh Vora,27,other,david45@example.com,+910218299934,2021,CLOUDCOMPUTING,Thoothukudi,2029
+296,Shravya Wali,19,male,bgola@example.com,6194895016,2025,AIML,Madanapalle,2028
+73,Lila Kaur,23,female,qsarin@example.org,01965949323,2024,TESTING,Jalna,2028
+237,Dipta Chauhan,25,other,gaurangi17@example.net,4846529837,2025,AI,Aurangabad,2028
+235,Leela Ramachandran,28,female,hdayal@example.org,0994673161,2020,AI,Saharsa,2027
+407,Praneel Mahal,21,female,varghesevasana@example.org,+914822071277,2021,TESTING,Dehradun,2027
+299,Saumya Sane,22,other,kondasanaya@example.net,+914475117789,2022,CLOUDCOMPUTING,Jehanabad,2026
+249,Pooja Kakar,27,other,qushi21@example.net,+911579506103,2022,DATA SCIENCE,Adoni,2029
+74,Niharika Saini,30,female,siya88@example.com,02800847096,2023,TESTING,Erode,2028
+36,Harinakshi Verma,19,male,damyanti38@example.com,09551855219,2023,AI,Motihari,2026
+203,Nidra Batra,23,male,wbora@example.com,02080492306,2025,AIML,Mathura,2028
+349,Jhalak Rana,25,female,imarandubey@example.net,+910809712628,2022,DATA SCIENCE,Rajpur Sonarpur,2025
+214,Vanya Seth,24,male,maneimaran@example.org,+913387602489,2022,CLOUDCOMPUTING,Sri Ganganagar,2029
+278,Samar Kunda,21,female,avi48@example.net,+914542918838,2020,CLOUDCOMPUTING,Mango,2028
+274,Nilima Kata,21,male,denaksh@example.net,+912083810577,2020,DATA SCIENCE,Raurkela Industrial Township,2026
+490,Sai Sabharwal,21,female,jyoti80@example.com,8422854133,2025,AIML,Kamarhati,2026
+122,Ekapad Randhawa,27,other,zayyan27@example.net,+915408118445,2025,DATA SCIENCE,Aurangabad,2029
+473,Lipika Sahota,18,other,amolwason@example.com,3602763027,2025,AIML,Gopalpur,2028
+106,Balhaar Sagar,20,other,fsekhon@example.net,2721931830,2020,DATA SCIENCE,Nagercoil,2028
+338,Indrajit Golla,28,other,warindernazareth@example.net,3790521577,2025,TESTING,Davanagere,2028
+339,Aadi Goda,19,other,nairfaras@example.org,05760923480,2022,TESTING,Tenali,2028
+337,Reva Dutta,23,other,brijeshkapadia@example.net,02370810940,2021,DATA SCIENCE,Uluberia,2028
+496,Ekiya Hari,22,male,vparsa@example.com,01345892695,2021,AI,Gudivada,2026
+66,Jeremiah Sankar,30,male,latachanchal@example.com,03961823756,2025,DATA SCIENCE,Siwan,2028
+479,Vedant Raman,20,other,harshil87@example.org,+914224079082,2020,CLOUDCOMPUTING,Belgaum,2029
+346,Jeet Goyal,18,male,vyanjana16@example.org,+919114453942,2020,AIML,Navi Mumbai,2027
+336,Aahana De,29,other,jaggigunbir@example.net,+916519353742,2022,AIML,Naihati,2029
+320,Avni Tripathi,26,other,baljiwanshah@example.org,3995726992,2023,DATA SCIENCE,Guna,2028
+28,Tamanna Rai,26,other,yahvi00@example.com,3375355794,2023,CLOUDCOMPUTING,Dibrugarh,2026
+206,Elijah Prakash,28,other,ravelhiral@example.net,7547378030,2021,DATA SCIENCE,Begusarai,2025
+309,Victor Keer,26,other,mannanchandran@example.com,+911215826227,2023,TESTING,Ambala,2025
+427,Gopal Barad,21,male,hemang44@example.net,+917556867000,2023,DATA SCIENCE,Serampore,2027
+72,Tejas Bora,23,other,amol72@example.com,+912310623930,2020,DATA SCIENCE,Nandyal,2025
+171,Aryan Badami,26,female,prasadomaja@example.net,05621967600,2025,CLOUDCOMPUTING,Dharmavaram,2025
+218,Aarna Sandal,19,male,tamannaarya@example.com,4491910576,2023,DATA SCIENCE,Khandwa,2026
+166,Neha Narayan,21,other,sainiikbal@example.net,02693258690,2020,TESTING,Bulandshahr,2028
+71,Arya Ramesh,26,male,dinaadhya@example.net,+916773295019,2024,DATA SCIENCE,Shimla,2028
+255,Dayita Deep,28,female,lalanaveen@example.net,02831130941,2020,CLOUDCOMPUTING,Thoothukudi,2028
+58,Ekaraj Sule,20,male,madhavi30@example.net,1892213446,2020,AI,Sasaram,2026
+268,Panini Sinha,19,male,lopa59@example.org,03423091078,2024,AIML,Jammu,2028
+7,Victor Thaker,28,female,ydara@example.org,08418051037,2022,AI,Hosur,2029
+89,Samuel Balan,27,other,osha46@example.net,+912951636278,2020,AIML,Kolkata,2025
+376,Balhaar Doctor,24,female,ishanideol@example.net,2934378912,2023,CLOUDCOMPUTING,Madhyamgram,2027
+380,Mahika Chowdhury,18,male,wahabvarughese@example.org,01907155522,2021,DATA SCIENCE,Bharatpur,2029
+70,Vrinda Kari,23,male,rajeshri90@example.com,+912674658260,2020,DATA SCIENCE,Jalandhar,2028
+45,Dalbir Bassi,30,female,udant28@example.net,9295505892,2022,AIML,Muzaffarpur,2027
+139,Ira Nath,22,male,mangatsachi@example.org,8242646373,2023,TESTING,Jalandhar,2027
+379,Gautami Dani,30,other,pkrishna@example.org,02911061013,2021,DATA SCIENCE,Bharatpur,2025
+173,Aarush Kari,29,male,raylipika@example.com,+918488651554,2025,AI,Bihar Sharif,2026
+334,Gunbir Gade,23,male,utkarsh63@example.net,+919127984953,2022,DATA SCIENCE,Chapra,2028
+350,Shivansh Chahal,29,male,pbiswas@example.org,+910867908388,2023,TESTING,Danapur,2028
+352,Teerth Dalal,27,other,tamannaraja@example.net,+919739882641,2023,AIML,Malda,2025
+306,Faras Hari,19,other,bhavya07@example.org,+913847322558,2025,AIML,Morena,2026
+144,Pahal Sandhu,27,male,chackochandresh@example.com,+913421102459,2020,AI,Bhiwani,2028
+272,Omkaar Saxena,24,other,iagrawal@example.net,+915710518817,2025,DATA SCIENCE,Gaya,2027
+242,Fitan Maharaj,22,female,cgolla@example.org,7400762195,2021,DATA SCIENCE,Nanded,2029
+319,Dalbir Dhawan,21,female,ghoshjackson@example.net,7775713424,2021,TESTING,Jamalpur,2029
+159,Ranveer Balakrishnan,20,male,nandarohan@example.net,4406932549,2023,CLOUDCOMPUTING,Proddatur,2026
+426,Udarsh Brar,24,female,bhavsarmitesh@example.com,7261244681,2025,AI,Aurangabad,2028
+461,Ikshita Agate,22,male,trivedidominic@example.net,7488808159,2022,AIML,Davanagere,2028
+470,Abeer Deo,22,other,yuvrajbaral@example.net,06813639311,2024,DATA SCIENCE,Kamarhati,2025
+315,Jairaj Bedi,21,female,charanraval@example.org,06839481425,2022,CLOUDCOMPUTING,Sasaram,2025
+491,Ojasvi Master,23,male,lajita92@example.com,03626045489,2020,AI,Bhavnagar,2028
+463,Karan Doctor,26,female,sharafadya@example.net,+910713468804,2021,AI,Solapur,2029
+291,Nitara Thaker,28,other,chatresh95@example.net,5172531265,2022,DATA SCIENCE,Proddatur,2025
+191,Charan Ramachandran,19,male,hemapingle@example.org,1705869237,2025,CLOUDCOMPUTING,Jehanabad,2028
+185,Balvan Goel,23,other,kapooraahana@example.com,2716173350,2022,AIML,Morena,2026
+265,Dhruv Mitra,27,female,keya29@example.com,04744291857,2022,CLOUDCOMPUTING,Bareilly,2025
+124,Ikbal Bhatt,27,female,prajagopal@example.org,+911158368839,2024,AI,Bhalswa Jahangir Pur,2025
+429,Bina Choudhary,30,male,yastigaba@example.net,04656776002,2025,DATA SCIENCE,Khandwa,2027
+282,Vasatika Luthra,20,other,varsha17@example.org,2128134766,2023,TESTING,Solapur,2026
+31,Shravya Randhawa,18,other,hitesh14@example.org,04199997165,2020,TESTING,Mumbai,2027
+316,Mason Subramanian,26,other,gchander@example.org,01183189214,2024,DATA SCIENCE,Amaravati,2028
+136,Jonathan D’Alia,22,other,fbains@example.com,+912032831502,2022,DATA SCIENCE,Pune,2025
+472,Darika Chana,21,female,dalalryan@example.com,00972327670,2023,TESTING,Amroha,2029
+9,Keya Gala,22,other,zmaharaj@example.com,+917329098777,2021,DATA SCIENCE,Imphal,2026
+373,Thomas Swaminathan,25,female,othaman@example.net,09742595512,2024,AI,Bikaner,2027
+391,Vrishti Chaudhari,30,other,jagdish09@example.com,+918964752222,2024,AI,Dindigul,2029
+359,Abhimanyu Saxena,23,female,davidchana@example.com,6577977967,2023,AIML,Jodhpur,2025
+292,Nilima Sami,30,male,irasanghvi@example.net,+913608572938,2023,AIML,Anand,2029
+254,Ekalinga Kala,23,male,charitasarin@example.org,+918620916227,2021,DATA SCIENCE,Amroha,2028
+80,Aahana Narain,28,other,gaurangoza@example.com,04829306461,2022,AI,Avadi,2025
+469,Hema Aggarwal,20,female,peterdara@example.org,05791907461,2021,TESTING,Rewa,2028
+414,Lakshit Padmanabhan,28,female,dalalvamakshi@example.com,+919057403808,2024,CLOUDCOMPUTING,Bilaspur,2027
+410,Devika Panchal,22,male,chhabranimrat@example.net,+918721213361,2022,TESTING,Udupi,2028
+303,Widisha Jani,26,other,isalvi@example.org,3687715904,2024,AI,Jalandhar,2027
+432,Harrison Baral,30,female,jai30@example.com,+917857329343,2022,AIML,Bettiah,2026
+450,Ayush Gala,29,other,nirjasrivastava@example.com,6773954088,2021,TESTING,Mathura,2027
+250,Jonathan Chowdhury,25,male,nathansaraf@example.net,0728611231,2020,AI,Muzaffarpur,2029
+88,Lohit Warrior,23,female,egara@example.com,00784342835,2022,DATA SCIENCE,Jhansi,2029
+365,Damini Sharaf,29,female,manansom@example.com,+915253943814,2020,DATA SCIENCE,Panchkula,2025
+409,Christopher Mani,20,male,dhritidugar@example.org,09868836381,2022,AIML,Kottayam,2026
+226,Laksh Subramanian,22,female,znarayan@example.net,+910763995486,2020,DATA SCIENCE,Patna,2025
+447,Anirudh Sha,27,male,rmahajan@example.org,05352738424,2024,TESTING,Malegaon,2026
+92,Caleb Kuruvilla,24,male,unnigoda@example.com,+913758206014,2025,AIML,Varanasi,2027
+335,Viraj Kurian,29,female,vanyasule@example.net,2183568095,2022,TESTING,Gaya,2027
+487,Nicholas Malhotra,19,other,oni38@example.com,4062766664,2020,CLOUDCOMPUTING,Saharanpur,2026
+478,Samaksh Handa,20,female,edwinqasim@example.org,0435980537,2023,TESTING,Phagwara,2027
+375,Gaurav Sane,21,male,sunderurishilla@example.net,5721315224,2024,CLOUDCOMPUTING,Anantapur,2025
+358,Ekaja Gole,22,male,wakeetamalhotra@example.com,+919277198843,2024,AI,Hyderabad,2025
+207,Chatura Shukla,18,other,gnagar@example.org,9436800682,2023,AIML,Rajkot,2026
+460,Jagat Seth,19,male,banjeet15@example.org,+919740826187,2020,CLOUDCOMPUTING,Kottayam,2028
+16,Baljiwan Gulati,26,male,ojasvi61@example.net,1149903276,2025,AIML,Tenali,2025
+200,Agastya Ramanathan,25,male,darikadixit@example.com,1046543790,2024,AI,Tinsukia,2025
+17,Tara Desai,22,male,kavyamurthy@example.net,9950321165,2024,DATA SCIENCE,Alwar,2027
+419,Bhavika Warrior,18,male,dewandayamai@example.net,00635027587,2023,CLOUDCOMPUTING,Morena,2027
+140,Aahana Vig,28,female,msahota@example.com,5215145805,2023,TESTING,Durgapur,2028
+138,Onveer Ahuja,22,male,eiravati73@example.org,05697598312,2023,CLOUDCOMPUTING,Danapur,2029
+458,Omisha Wason,21,female,sakshamramakrishnan@example.com,09218557402,2022,CLOUDCOMPUTING,Ramgarh,2025
+406,Ganga Modi,22,other,amruta47@example.org,+911274790451,2020,AIML,Giridih,2027
+462,Niharika Soni,30,female,yuvrajpalan@example.com,+912875862627,2023,AI,Uluberia,2025
+43,Ekantika Hegde,22,male,purohitzehaan@example.net,2594086805,2025,AI,South Dumdum,2025
+11,Abhimanyu Agarwal,18,male,imody@example.net,4807599832,2022,AI,Purnia,2025
+180,Yatan Varma,19,female,hgoda@example.net,7899082102,2025,TESTING,Sonipat,2027
+123,Benjamin Tank,19,male,pushti51@example.com,+913979544213,2020,AIML,Ichalkaranji,2025
+421,Wridesh Master,28,other,bhavya82@example.com,+914740094752,2023,TESTING,Kavali,2028
+412,Isaac Ratti,18,other,darika64@example.com,+911759241844,2025,DATA SCIENCE,Dehri,2026
+440,Yahvi Chaudhuri,20,other,venkataramansiddharth@example.com,2424237959,2024,DATA SCIENCE,Medininagar,2029
+327,Chaman Kaul,29,female,omaja94@example.org,7516239348,2022,AIML,Kadapa,2027
+261,Nidra Kala,23,male,ikshita27@example.net,04917011915,2020,TESTING,Gudivada,2026
+190,Alexander Puri,22,male,advikadeshpande@example.org,+919114234511,2023,AIML,Shahjahanpur,2028
+456,Alka Sethi,27,male,deolrohan@example.net,01769944511,2024,AI,Jodhpur,2026
+269,Banjeet Goswami,18,other,sarasehgal@example.com,07153882669,2020,CLOUDCOMPUTING,Sonipat,2029
+102,Xavier Viswanathan,29,other,sankarpeter@example.com,06950780558,2024,DATA SCIENCE,Eluru,2025
+363,Urvi Mahajan,27,male,sachdevanamika@example.com,08330702622,2021,AIML,Jamshedpur,2027
+100,Finn Bala,25,female,yasti39@example.com,4045343970,2022,CLOUDCOMPUTING,Phusro,2025
+27,Meera Dugar,20,other,chandreshbahl@example.org,7078828157,2024,CLOUDCOMPUTING,Karaikudi,2028
+288,Libni Chahal,26,male,dsachar@example.net,0460265655,2024,TESTING,Bhilai,2028
+130,Girindra Sanghvi,22,male,moreabdul@example.com,1582785709,2023,AI,Madanapalle,2027
+474,Dalaja Garde,29,other,ladbhavna@example.com,05998517560,2023,AI,Pallavaram,2029
+232,Madhav Pandya,24,other,nidhi53@example.com,+911982682445,2024,DATA SCIENCE,Jhansi,2029
+114,Yashodhara Karpe,22,female,ladli77@example.com,06358979975,2024,TESTING,Phusro,2026
+65,Mugdha Desai,29,male,choudharyudarsh@example.org,6084262444,2025,AIML,Uluberia,2027
+131,Tarak Butala,22,female,dhillonkrishna@example.org,+914962833926,2021,DATA SCIENCE,Kavali,2026
+399,Eta Ben,19,other,nimratgrover@example.com,2368629243,2023,DATA SCIENCE,Narasaraopet,2028
+4,Janya Patla,21,female,jsampath@example.net,+916452981105,2020,AIML,Bally,2026
+302,Gauri Chawla,21,other,ekanshsavant@example.com,+918686334169,2020,AI,Rourkela,2027
+326,Nitesh Wason,27,other,seshadrijhalak@example.net,08172589323,2023,DATA SCIENCE,Loni,2028
+154,Avni Mann,21,male,sminhas@example.com,+912256562371,2022,CLOUDCOMPUTING,Udupi,2028
+75,Lipika Mody,23,other,neelmani@example.org,0937102116,2023,AI,Shivpuri,2025
+211,Anita Chhabra,21,male,aarushrout@example.org,+913148061784,2024,AI,Jabalpur,2027
+248,Harini Krish,23,male,vasudhadeo@example.org,06409663014,2021,CLOUDCOMPUTING,Chinsurah,2029
+400,Benjamin Varma,20,female,igoyal@example.com,05924806571,2020,AI,Bongaigaon,2025
+294,Warhi Verma,19,male,olivermody@example.org,02551879082,2021,DATA SCIENCE,Ambattur,2028
+22,Gabriel Mutti,27,female,krishnadhar@example.com,09362455560,2024,CLOUDCOMPUTING,Nadiad,2025
+468,Balendra Dugar,30,male,krishnavivaan@example.com,7877434543,2023,AI,Kolhapur,2026
+133,Leena Reddy,26,female,ridhibora@example.net,+915682651381,2025,AIML,Kolkata,2027
+14,Chandresh Ganesan,19,male,balhaar64@example.net,8575012775,2022,TESTING,Kharagpur,2025
+164,Chavvi Dugar,22,female,fredericksolanki@example.com,+917970862314,2021,TESTING,Jalna,2028
+257,Nilima Walla,21,other,robert63@example.com,4082985353,2025,CLOUDCOMPUTING,Bijapur,2027
+437,Triya Ben,30,female,zaitra13@example.net,3282032137,2025,AI,Ambarnath,2025
+99,Thomas Krishnamurthy,18,male,ucchalparsa@example.com,5822776283,2024,AIML,Eluru,2027
+42,Zarna Kumar,30,female,pillaiekaja@example.com,+910777711554,2024,TESTING,Begusarai,2029
+263,Ishanvi Kaur,29,male,timothy19@example.org,2830913017,2023,CLOUDCOMPUTING,Haridwar,2029
+98,Vrinda Parmer,28,other,fkibe@example.net,+916284089172,2024,CLOUDCOMPUTING,Hyderabad,2028
+121,Andrew Shetty,30,male,yashawini10@example.org,2155224295,2023,CLOUDCOMPUTING,Korba,2029
+148,Unnati Bahri,29,female,yochana45@example.org,03216652746,2020,AI,Jalna,2026
+343,Indali Dhingra,24,female,wahabnarayan@example.org,05835382714,2021,TESTING,Gopalpur,2029
+423,Devika Sami,28,male,jpadmanabhan@example.net,+915815489931,2020,DATA SCIENCE,Patna,2025
+195,Indali Setty,24,male,ekbal31@example.org,+915503672736,2020,AI,Bhalswa Jahangir Pur,2027
+256,Mohini Kadakia,25,other,upma50@example.com,02673964341,2020,CLOUDCOMPUTING,Orai,2026
+217,Ria Kari,20,male,nikitasarna@example.com,00313660014,2024,CLOUDCOMPUTING,Bhalswa Jahangir Pur,2029
+113,Raagini Nori,21,other,maya39@example.net,+910726762167,2020,AIML,Malda,2029
+60,Nidra Randhawa,27,other,rastogiqabil@example.org,2927347581,2020,DATA SCIENCE,Uluberia,2025
+247,Aayush Bhatia,18,female,kapadiaalka@example.org,+918547077358,2022,CLOUDCOMPUTING,Gangtok,2029
+431,Gunbir Dugal,24,female,wazirdada@example.net,01677088383,2020,AIML,Miryalaguda,2025
+318,Chandani Goswami,22,female,qdhillon@example.org,+917391245732,2023,AI,Tumkur,2025
+355,Charles Borah,18,male,bajwanikita@example.org,5231928741,2025,AIML,Gaya,2028
+67,Daksha Sem,30,female,pratyushsem@example.net,1717694474,2023,DATA SCIENCE,Gandhidham,2026
+109,Krishna Halder,20,other,dalianachiket@example.net,01996613867,2025,AI,Rampur,2028
+2,Ojasvi Ghose,18,male,xsastry@example.com,4882217384,2023,TESTING,Serampore,2026
+63,Warda Palla,20,male,lokebrinda@example.net,+919143227306,2024,DATA SCIENCE,Ongole,2029
+348,Wahab Krishnan,23,female,qverma@example.org,1845879237,2023,CLOUDCOMPUTING,Ballia,2027
+37,Edhitha Manne,25,other,parmercharan@example.org,+919019258546,2024,AIML,Shimla,2026
+147,Rachita Singhal,29,other,mohini32@example.org,4265324242,2020,TESTING,Ahmednagar,2025
+158,Nandini Wali,22,female,omghose@example.com,5231810695,2023,AI,Panipat,2029
+270,Kabir Chauhan,19,male,oeshibabu@example.org,+911558638840,2023,AI,Berhampur,2026
+127,Faraj Pai,26,other,kpalla@example.net,05444400902,2022,TESTING,Hyderabad,2025
+230,Zashil Devi,22,male,gaurang09@example.net,06233731175,2023,TESTING,Chandigarh,2028
+480,Dipta Nagarajan,20,other,rattanvedhika@example.com,+915956609293,2020,DATA SCIENCE,Ahmedabad,2026
+396,Chasmum Ratti,21,male,padmanabhananjali@example.org,+910023997108,2024,DATA SCIENCE,Berhampore,2026
+374,Xiti Andra,22,other,jyoti95@example.org,3389821588,2022,AIML,Bikaner,2029
+411,Warda Tailor,25,male,pratyush31@example.net,06711155630,2021,DATA SCIENCE,Mangalore,2027
+169,Odika Jha,20,other,anmolbains@example.com,+916476124195,2022,AI,Buxar,2029
+34,Anya Shetty,28,other,zkuruvilla@example.com,+912244081163,2023,AI,Vijayanagaram,2029
+168,Bahadurjit Dhar,24,other,haritaagate@example.net,02967053682,2025,AI,Hindupur,2025
+167,Tejas Pant,19,other,biswasupadhriti@example.net,3049015763,2020,DATA SCIENCE,Tirupati,2029
+266,Gayathri Deol,22,other,lbasak@example.com,00989218003,2023,DATA SCIENCE,Bhagalpur,2029
+341,Jhalak Iyer,20,other,odeshpande@example.com,1413344387,2025,AI,Gwalior,2025
+97,Jairaj Dyal,27,other,choudharyteerth@example.org,04629718854,2022,AIML,Kumbakonam,2026
+119,Krisha Dada,19,male,geravincent@example.com,+916288507092,2024,DATA SCIENCE,Bellary,2026
+477,Onveer Srinivasan,18,female,aashibali@example.org,04531107928,2025,AI,Bhavnagar,2028
+289,Dayamai Nagy,21,male,duttaishani@example.net,00365531383,2020,AIML,Gwalior,2028
+466,Rushil Dugar,26,other,urishilla95@example.com,5580331999,2022,DATA SCIENCE,Ajmer,2028
+435,Vansha Ratta,25,other,chauhanchampak@example.com,+915790511144,2024,TESTING,Avadi,2028
+465,Yahvi Khosla,20,female,bhavnaborra@example.net,02401538010,2025,TESTING,Uluberia,2027
+33,Rachit Sarkar,28,other,prasadishwar@example.org,6232176358,2020,AI,Aurangabad,2027
+219,Lila Parekh,30,female,mannehitesh@example.com,07403763078,2021,TESTING,Gandhidham,2029
+49,Gaurav Parmer,28,male,jkant@example.org,03972814403,2022,DATA SCIENCE,Jaunpur,2027
+135,Patrick Khosla,26,female,ssolanki@example.net,+916254660983,2023,AIML,South Dumdum,2028
+372,Maanas Saha,22,female,manya27@example.net,3776495828,2020,CLOUDCOMPUTING,Bangalore,2028
+308,Aarush Deep,22,male,obajaj@example.org,9719284892,2024,AIML,Chittoor,2028
+40,Indira Badami,29,female,ebobal@example.com,+911662386020,2024,TESTING,Amroha,2028
+328,Waida Tiwari,19,male,mitalupadhriti@example.net,04100569710,2020,DATA SCIENCE,Ahmedabad,2027
+162,Vrinda Ramachandran,24,female,neelimaom@example.net,5764434750,2024,DATA SCIENCE,Pali,2028
+353,Om Sule,29,female,avi83@example.org,01177817574,2023,DATA SCIENCE,Sonipat,2025
+137,Ojasvi Ram,28,other,ria39@example.com,06893453975,2024,CLOUDCOMPUTING,Sagar,2027
+276,Gabriel Dora,27,male,olall@example.net,+912741892655,2024,DATA SCIENCE,Eluru,2028
+68,Aradhana Borra,25,male,amara75@example.net,05933672804,2024,AI,Satna,2028
+325,Theodore Khatri,28,other,xalak88@example.com,+912117610126,2024,AI,Lucknow,2026
+209,Ranveer Sachar,24,female,ishita92@example.com,+913399201469,2025,CLOUDCOMPUTING,Bhimavaram,2026
+21,Rehaan Wali,24,male,nandadalbir@example.com,4156969186,2023,TESTING,Ratlam,2028
+95,Nicholas Ram,27,female,falak32@example.org,00705042410,2022,AI,Lucknow,2025
+493,Pranav Sani,23,male,lankabhavini@example.net,+917614766876,2023,AIML,Kumbakonam,2028
+312,Hema Shukla,27,male,siddharthbarad@example.org,8044330405,2022,CLOUDCOMPUTING,Muzaffarpur,2025
+236,Dalaja Keer,23,female,tejasthakkar@example.net,08097412458,2020,AI,Jammu,2029
+82,Pranit Dugar,30,female,gaurangi07@example.com,06766463101,2025,AI,Rewa,2028
+183,Girik Sathe,22,other,magartimothy@example.org,+915976611168,2025,TESTING,Vadodara,2028
+216,Timothy Mittal,24,other,dubeleela@example.org,6192017789,2024,DATA SCIENCE,Hubli–Dharwad,2027
+238,Ojas Bhalla,18,female,theodorekashyap@example.org,08663287925,2020,AI,Tirupati,2027
+416,Unni Wagle,19,male,liamdube@example.com,+917433000154,2020,AI,Jamnagar,2026
+449,Pushti Trivedi,24,female,sainireyansh@example.com,01340971489,2025,CLOUDCOMPUTING,Mahbubnagar,2025
+212,Jeremiah Dora,26,other,qsagar@example.com,0931244877,2024,AI,Kharagpur,2025
+38,Rajata Buch,25,male,frederickdhaliwal@example.net,+914496831976,2022,AI,Indore,2029
+280,Arjun Subramaniam,21,male,choudhrykashvi@example.net,0941914963,2024,AI,Ghaziabad,2027
+39,Advaith Virk,30,male,bhavyaprakash@example.com,6736602911,2022,TESTING,Ballia,2025
+390,Amaira Brahmbhatt,28,female,isaiahoza@example.net,04657393184,2021,AI,Kharagpur,2026
+295,Arya Sethi,18,male,stripathi@example.com,+917622933596,2020,CLOUDCOMPUTING,Hazaribagh,2027
+129,Rajeshri Seshadri,25,female,binadate@example.com,07701405715,2021,AIML,Karnal,2028
+81,Veda Lad,29,male,dugalomaja@example.com,+913322528722,2022,AIML,Ozhukarai,2026
+369,Quincy Mangat,18,male,kashish90@example.com,08647878115,2023,CLOUDCOMPUTING,Dindigul,2027
+497,Priya Dubey,28,other,jalsachaudhuri@example.net,1133559181,2024,TESTING,Aizawl,2027
+342,Dominic Mangal,21,male,ravianamika@example.org,+919946534339,2020,CLOUDCOMPUTING,Junagadh,2026
+228,Unnati Patil,28,male,kotaanamika@example.com,6677370458,2022,AI,Bhavnagar,2025
+395,Gautam Hayre,20,other,omajabhattacharyya@example.org,04712076911,2025,DATA SCIENCE,Saharanpur,2029
+240,Henry Kurian,24,female,indrajit54@example.net,+916051511186,2020,DATA SCIENCE,Amaravati,2025
+84,Faraj Oak,30,female,johalxalak@example.org,7129706293,2023,AI,Gopalpur,2026
+264,Aarav Saraf,23,male,waliwarda@example.com,09680928685,2025,AI,Miryalaguda,2027
+181,Orinder Dhar,24,female,pallaneha@example.com,01535370266,2024,TESTING,Kurnool,2026
+370,Maanav Gala,23,female,watikachaudry@example.org,8106110469,2021,AI,Nadiad,2029
+377,Forum Lalla,21,female,kalitahredhaan@example.net,+915584329223,2025,AIML,Aurangabad,2025
+243,Tanmayi Kohli,29,male,vedhikadass@example.net,+917733156614,2024,DATA SCIENCE,Bihar Sharif,2025
+132,Mekhala Sankaran,29,male,qshroff@example.org,8654651909,2023,TESTING,Akola,2025
+271,Ishaan Sood,22,male,oaksimon@example.org,0340084624,2023,TESTING,Sonipat,2028
+192,Harish Badal,18,other,yasti67@example.com,08841940736,2021,AI,Dhule,2025
+402,Chaitaly Korpal,29,female,qabil90@example.com,06053162079,2025,DATA SCIENCE,Ajmer,2029
+61,Zayyan Srinivasan,23,female,yatinkapur@example.net,+919438877062,2020,CLOUDCOMPUTING,Bhubaneswar,2028
+492,Naveen Batta,20,other,pnarayan@example.com,05790694688,2022,AIML,Latur,2029
+332,Hamsini Barman,22,other,kdesai@example.org,+918589446594,2022,DATA SCIENCE,Yamunanagar,2028
+57,Lila Ram,29,female,reddyviraj@example.net,4219507473,2023,TESTING,Secunderabad,2025
+448,Unnati Goswami,20,male,deepachopra@example.org,08486059267,2024,DATA SCIENCE,Gudivada,2027
+165,Karan Singh,20,male,abhandari@example.com,+918867256983,2025,AIML,Chinsurah,2028
+484,Timothy Ganesan,27,other,fitan05@example.org,5334551980,2023,AIML,Dehri,2028
+488,Dalaja Dara,18,female,poojananda@example.net,6203055363,2024,AIML,Loni,2026
+244,Jhalak Dayal,27,other,varghesehredhaan@example.org,1466645248,2020,DATA SCIENCE,Gangtok,2026
+386,Pavani Koshy,22,male,chandran53@example.com,+911040774435,2023,CLOUDCOMPUTING,Bally,2026
+23,Neha Garg,27,male,dayamai01@example.net,07955108410,2025,AIML,Jalna,2029
+146,Vasudha Naik,29,other,morediya@example.com,5176217302,2020,TESTING,Jamshedpur,2025
+152,Pratyush Lal,23,female,ishanikadakia@example.org,0085987725,2020,TESTING,Aligarh,2025
+360,Adweta Kata,25,female,kararaksha@example.com,+915527608266,2022,AI,Hubli–Dharwad,2029
+175,Rajata Agarwal,26,female,benjamin41@example.net,+912888022060,2023,CLOUDCOMPUTING,Vijayawada,2027
+108,Ubika Sami,29,other,pillaisamarth@example.net,02189612778,2020,AI,Madhyamgram,2027
+403,Hritik Aggarwal,27,other,zehaan00@example.net,+917080126780,2024,DATA SCIENCE,Bardhaman,2025
+12,Champak Rajagopal,22,female,mannvaishnavi@example.com,6303309787,2024,TESTING,Motihari,2025
+418,Bhavika Madan,26,female,yatanhegde@example.net,+912007094970,2025,TESTING,Ambattur,2029
+239,Bhavna Iyer,21,male,zjoshi@example.org,3317645367,2020,TESTING,Kamarhati,2028
+286,Kamala Ramachandran,19,male,barkha49@example.com,+916736225996,2020,DATA SCIENCE,Bilaspur,2028
+210,Nidra Dass,23,female,niharikahayre@example.com,00888245582,2022,CLOUDCOMPUTING,Bhind,2027
+422,Amaira Rattan,26,other,pathakira@example.org,+911353721614,2023,AI,Kadapa,2026
+362,Benjamin Kale,20,other,amerchant@example.com,2031325498,2021,DATA SCIENCE,Dharmavaram,2025
+205,Saanvi Sheth,21,other,charles85@example.net,05495943216,2024,TESTING,Pondicherry,2025
+77,Girindra Datta,29,other,tejas04@example.org,+911775406909,2021,DATA SCIENCE,Jamnagar,2028
+128,Libni Buch,23,other,mahika54@example.com,09550866505,2025,TESTING,Sambalpur,2025
+451,William Parsa,29,female,chadhanidhi@example.com,07267168607,2021,AI,Phusro,2029
+5,Damini Sood,29,other,gaurika32@example.org,+919695871604,2024,TESTING,Hapur,2026
+394,Shivani Ranganathan,20,other,hbains@example.org,6660933910,2020,CLOUDCOMPUTING,Asansol,2028
+204,Kashish Mann,30,male,golaishanvi@example.org,3696922811,2022,CLOUDCOMPUTING,Sasaram,2027
+101,Abha Choudhary,28,female,zaidtella@example.org,01141892841,2023,TESTING,Rourkela,2025
+182,Lopa Mani,28,other,varmamitali@example.net,3894626507,2021,TESTING,Bulandshahr,2027
+197,Udant Khatri,21,other,parthdhillon@example.com,09321252498,2025,CLOUDCOMPUTING,Sasaram,2025
+116,Ekavir Tank,30,female,chaudryfalguni@example.org,+910757471705,2023,AI,Darbhanga,2029
+107,Jason Nath,22,female,patrick90@example.org,+916027613035,2020,AI,Ambala,2026
+241,Laksh Pandey,20,female,arya58@example.net,2023727901,2024,CLOUDCOMPUTING,Gwalior,2029
+46,Alka Mangat,19,other,omisha48@example.com,+913850294531,2023,TESTING,Tadepalligudem,2025
+452,Azad Lalla,28,male,chasmum49@example.org,+913154296591,2022,AI,Bihar Sharif,2027
+330,Oliver Subramanian,27,male,saikala@example.net,+914216887829,2020,AIML,Thane,2028
+76,Chanchal Devi,18,female,rishi01@example.net,06982020270,2025,DATA SCIENCE,Sambhal,2029
+273,Luke Morar,23,female,darshbalay@example.com,+919209685357,2023,AI,Thoothukudi,2029
+69,Utkarsh Sant,21,female,oliverramanathan@example.org,4166872429,2020,TESTING,Bongaigaon,2026
+311,Hamsini Sibal,26,female,tmajumdar@example.org,02212892281,2025,TESTING,Anantapuram,2028
+225,Oscar Pau,29,female,bailanay@example.net,3032555714,2020,AI,Moradabad,2029
+305,Bhavini Datta,28,other,behlbarkha@example.net,+913921115908,2020,AI,Aurangabad,2029
+314,Vivaan Devi,24,male,choudhryanay@example.com,9055208972,2020,TESTING,Sonipat,2029
+393,Chandresh Pillai,21,female,shaurya39@example.org,9864673136,2024,DATA SCIENCE,Purnia,2026
+15,Yashodhara Pant,24,other,neelimamangal@example.org,+918035021152,2020,AI,Hubli–Dharwad,2028
+231,Azad Loyal,26,female,balvankara@example.org,07808476127,2024,AIML,Bhopal,2027
+246,Pranav Sachar,25,other,aashi48@example.net,09336754255,2021,DATA SCIENCE,Kakinada,2025
+176,Mitesh Ram,26,other,omodi@example.com,02221214181,2022,AI,Korba,2027
+323,Vedant Edwin,24,female,munshiaachal@example.net,08961594757,2022,TESTING,Varanasi,2025
+329,Warinder Rajagopal,25,male,dattavansha@example.net,08862458609,2022,DATA SCIENCE,Imphal,2028
+285,Henry Chanda,21,male,peter16@example.net,00562472330,2020,TESTING,Aligarh,2028
+436,Charan Dhingra,20,female,nirjachaudry@example.org,08097135836,2021,TESTING,Bhatpara,2026
+385,Saksham Sood,20,female,pallafarhan@example.net,+915426302151,2025,AIML,Dhule,2025
+13,Lipika Rama,26,other,devikashish@example.org,04119895163,2023,TESTING,Tiruppur,2025
+199,Zashil Sant,24,male,ushroff@example.com,+919618590759,2025,DATA SCIENCE,Bardhaman,2028
+310,Kritika Sengupta,21,other,hemal09@example.org,0773801224,2024,TESTING,Siliguri,2029
+415,Aishani Kale,30,other,dseth@example.net,1249464234,2024,TESTING,Sangli-Miraj & Kupwad,2025
+417,Chaaya Mitra,21,female,ranbirkanda@example.org,+913998157644,2023,TESTING,Parbhani,2027
+186,Sara Barman,18,female,rachanasuri@example.org,3774854979,2024,AI,Katihar,2026
+475,Rohan Saran,29,male,triptikala@example.net,2169487053,2024,AIML,Sambalpur,2027
+446,Samar Iyer,20,male,khatrieta@example.net,+914602707649,2022,AIML,Motihari,2027
+30,Balvan Mahal,30,other,aluthra@example.com,+910418789361,2022,DATA SCIENCE,Siliguri,2027
+151,Vidhi Kuruvilla,20,female,jeevika41@example.org,+917338602689,2023,DATA SCIENCE,Haridwar,2028
+384,Ayaan Mohan,26,other,samesh94@example.org,2741175795,2025,AIML,Medininagar,2027
+333,Lajita Edwin,27,other,ladhemani@example.org,0969938167,2024,AIML,Gaya,2028
+193,Chaitaly Minhas,22,male,handanilima@example.com,6410605938,2021,DATA SCIENCE,Panvel,2027
+53,Charvi Barman,20,female,vermakevin@example.com,+919228216117,2020,CLOUDCOMPUTING,Dindigul,2025
+298,Ucchal Nanda,30,male,tanvirana@example.com,+916825676583,2025,AI,Ambarnath,2029
+356,Liam Borde,20,other,tamanna45@example.com,+919832214619,2024,AIML,Navi Mumbai,2029
+50,Faras Chakrabarti,24,male,girishprasad@example.org,9842197390,2021,AI,Indore,2026
+351,Ekta Bala,22,other,manequincy@example.net,01948827602,2021,TESTING,Noida,2026
+364,Ladli Kannan,21,male,xnaidu@example.com,+911951016121,2025,DATA SCIENCE,Salem,2029
+177,Zayan Bala,22,other,balasubramanianekaraj@example.com,0030040835,2020,AIML,Sirsa,2028
+178,Bishakha Batra,29,female,ekaja46@example.net,+919901097032,2022,AI,Thane,2029
+202,Ikbal Date,25,male,neelima55@example.net,6317564505,2020,CLOUDCOMPUTING,Ludhiana,2028
+322,Viraj Buch,27,female,chavviram@example.com,+918231239083,2023,DATA SCIENCE,Panipat,2029
+213,Faris Shroff,27,male,ksampath@example.org,+912938005941,2021,TESTING,Guna,2028
+117,Lucky Vig,20,other,mukhopadhyayvincent@example.net,02318194577,2021,AI,Allahabad,2026
+398,Deepa Bail,25,other,oeshi04@example.com,7529823114,2025,TESTING,Surat,2026
+471,Neel Nigam,19,female,nmahal@example.com,+919187591822,2023,AIML,Ludhiana,2027
+267,Harinakshi Saran,28,male,jasonnarula@example.org,06443323922,2025,AI,Raiganj,2029
+229,Oviya Kadakia,23,female,prashadindrajit@example.net,07435909103,2020,AI,Jamalpur,2029
+25,Samuel Sethi,21,male,pooja53@example.org,+917224260339,2023,TESTING,Nagercoil,2028
+476,Aahana Palla,21,male,ojaskumer@example.com,3782377917,2022,AI,Firozabad,2025
+293,Baljiwan Rana,27,female,zdoshi@example.org,6291783300,2021,DATA SCIENCE,Ranchi,2025
+455,Anirudh Sehgal,29,female,vansha31@example.net,+914362515155,2020,AIML,Aurangabad,2027
+120,Raagini Morar,23,male,narayananoni@example.com,6769595626,2021,TESTING,Thoothukudi,2025
+157,Jalsa Toor,28,male,nathanmemon@example.org,+917554141582,2021,DATA SCIENCE,Sambalpur,2026
+174,Vidhi Soni,29,other,idugal@example.net,+912983625635,2022,AI,Durg,2027
+283,Advay Bhalla,26,female,ttata@example.org,08602654904,2025,AIML,Tadipatri,2029
+453,Amaira Char,28,female,bhatsarthak@example.net,+915945742827,2024,CLOUDCOMPUTING,Imphal,2027
+420,Gabriel Handa,21,other,ksinghal@example.com,0861672177,2022,AIML,Alwar,2029
+404,Robert Ramakrishnan,26,female,idika17@example.net,6568526185,2020,AIML,Siliguri,2027
+321,Onveer Bose,19,other,ahujanandini@example.org,02535436265,2024,AIML,North Dumdum,2025
+441,Pranav Mahal,26,male,fbiswas@example.org,7445566545,2020,TESTING,Unnao,2029
+51,Lila Sridhar,29,male,bhavika47@example.net,06392314834,2021,AIML,Shimoga,2026
+126,Upasna Pau,21,male,advay71@example.com,5957191533,2021,TESTING,Kottayam,2027
+150,Samar Nori,18,other,sanirobert@example.org,0329189923,2020,AIML,Anantapur,2027
+443,Theodore Gulati,24,other,utkarsh51@example.com,03627627772,2025,DATA SCIENCE,Ambala,2028
+251,Nilima Radhakrishnan,19,other,gautami16@example.org,01643220020,2021,DATA SCIENCE,Guwahati,2029
+378,Ryan Rama,18,other,rakshaaurora@example.net,+910625307624,2020,TESTING,Shivpuri,2026
+91,Bhavini Agate,23,female,baralhritik@example.org,00593236859,2024,DATA SCIENCE,Kochi,2029
+361,Michael Kar,24,male,waida66@example.net,05770045399,2022,TESTING,Danapur,2029
+184,Guneet Narayan,24,male,ishani85@example.com,+916859800833,2022,AIML,Ujjain,2027
+340,Chameli Mander,27,other,gbadal@example.org,+916347727276,2021,CLOUDCOMPUTING,Saharanpur,2027
+457,Wahab Gokhale,24,other,vansha36@example.com,3402447926,2020,DATA SCIENCE,Kadapa,2029
+428,Brinda Virk,27,female,gbawa@example.com,+912579786105,2023,TESTING,Darbhanga,2027
+371,Bhavna Mani,26,female,sarthakpandit@example.com,+914504482290,2021,DATA SCIENCE,Erode,2026
+156,Umang Mistry,30,male,riasarna@example.net,7664546328,2022,TESTING,Jalandhar,2027
+481,Yamini Kale,18,male,frederick35@example.net,5039401035,2021,CLOUDCOMPUTING,Bhagalpur,2029
+187,Omkaar Sahni,21,female,khuranaoni@example.org,09162415351,2025,AI,Berhampore,2025
+20,Chandran Mall,29,female,sarnaudyati@example.org,02954619351,2025,AIML,Dhanbad,2026
+145,Alka Nath,26,male,jagat43@example.net,09242019279,2023,TESTING,Mango,2025
+56,Theodore Sura,23,female,siddharth04@example.org,7098365849,2025,DATA SCIENCE,Dharmavaram,2027
+354,Upma Walla,18,other,oviya93@example.com,8381799602,2024,TESTING,Bangalore,2027
+104,Jagrati Kant,30,male,alexander20@example.com,+910715975573,2024,CLOUDCOMPUTING,Morena,2027
+304,Xalak Gupta,20,female,sanghviaryan@example.net,9630489456,2021,TESTING,Bettiah,2028
+93,Darika Kara,25,male,bakhshi89@example.com,+910758732466,2020,DATA SCIENCE,Vellore,2027
+392,Shravya Maharaj,20,female,bgour@example.net,7962521297,2021,AIML,Jhansi,2025
+301,Aarini Grewal,29,female,shettysamaksh@example.com,07738104158,2021,CLOUDCOMPUTING,Raipur,2029
+279,Ijaya Patla,27,other,gauri95@example.com,+919694814354,2022,TESTING,Saharanpur,2028
+382,Lila Mishra,20,male,kamalapall@example.org,08889827576,2024,AI,Bhagalpur,2025
+78,Bakhshi Sathe,22,male,mammenwahab@example.com,9337918010,2020,TESTING,Kharagpur,2027
+142,Zehaan Aurora,26,male,oeshi01@example.com,8365075199,2025,AI,Amaravati,2029
+161,Jatin Arya,24,other,rbalakrishnan@example.com,+917439500335,2023,TESTING,Bhavnagar,2025
+486,Divya Vasa,26,other,abhimanyuhalder@example.net,+917457462262,2022,TESTING,Visakhapatnam,2025
+10,Nitesh Bhatia,28,male,girindrasankaran@example.com,+919898183911,2021,AI,Dehradun,2026
+290,Ekaja Mittal,28,female,bswaminathan@example.com,+910625377125,2023,CLOUDCOMPUTING,Anantapuram,2026
+94,Mitesh Palan,22,other,somanmaanas@example.com,1729307916,2023,DATA SCIENCE,Hapur,2026
+252,Tarak Pai,19,female,imodi@example.org,+911066758706,2023,AIML,Haldia,2028
+41,Lekha Banerjee,20,male,rattanchanchal@example.com,+913961722352,2023,AI,Kadapa,2027
+198,Nihal Grewal,23,male,saanvikunda@example.com,7813961066,2022,AI,Bidhannagar,2027
+260,Dalaja Uppal,18,female,nadkarnividhi@example.org,05414126785,2020,CLOUDCOMPUTING,Loni,2027
+300,Jairaj Goda,19,female,acharyaqasim@example.org,09629773569,2025,AI,Ratlam,2026
+118,Urvashi Din,20,female,satheupadhriti@example.org,08094665522,2022,CLOUDCOMPUTING,Shahjahanpur,2029
+52,Arin Shankar,25,other,eshanaatwal@example.org,03606042075,2023,TESTING,Bikaner,2029
+179,Aashi Bhatnagar,21,male,vihaan16@example.com,6215035673,2023,CLOUDCOMPUTING,Khora ,2029
+275,Aarini Ganesh,26,female,bahadurjit46@example.org,09357876834,2025,TESTING,Chennai,2026
+3,Frado Rau,19,male,jatin17@example.com,09228952207,2024,TESTING,Jalgaon,2026
+454,Daniel Dass,28,female,lchahal@example.net,2457703929,2021,AI,Karnal,2025
+196,Yauvani Sarin,25,other,chameliranganathan@example.com,+919064890087,2021,AIML,Medininagar,2027
+467,Abdul Chhabra,19,female,balakrishnanchameli@example.com,2698969389,2025,TESTING,Berhampore,2025
+433,Faris Badal,30,male,ubarman@example.com,+912593366490,2020,AIML,Bathinda,2026

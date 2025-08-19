@@ -1,0 +1,17 @@
+use mydatabase;
+SELECT s.student_id,s.student_name,p.average_score FROM student s JOIN program p ON s.student_id=p.student_id JOIN softskill sof ON p.student_id=sof.student_id ORDER BY p.average_score DESC,sof.average_softskill DESC;
+SELECT s.student_id,s.student_name,p.problem_solved FROM student s JOIN program p ON s.student_id=p.student_id ORDER BY p.problem_solved DESC;
+SELECT s.student_id,s.student_name,pa.internship_completed FROM student s JOIN placement pa ON s.student_id=pa.student_id ORDER BY pa.internship_completed DESC;
+SELECT s.student_id,s.student_name,pa.placement_package FROM student s JOIN placement pa ON s.student_id=pa.student_id ORDER BY pa.placement_package DESC;
+SELECT s.student_id,s.student_name,pa.student_id FROM student s JOIN placement pa ON s.student_id=pa.student_id WHERE pa.placement_status='NotReady';
+SELECT s.student_id,s.student_name,p.program_id FROM student s JOIN program p ON s.student_id=p.student_id  JOIN softskill sof ON p.student_id=sof.student_id WHERE p.average_score BETWEEN 7 AND 100 AND sof.average_softskill BETWEEN 75 AND 100;
+SELECT s.student_id,s.student_name,p.average_score FROM student s JOIN program p ON s.student_id=p.student_id  JOIN softskill sof ON p.student_id=sof.student_id WHERE p.average_score BETWEEN 50 AND 100 AND sof.average_softskill BETWEEN 50 AND 100;
+SELECT s.student_id,s.student_name,p.last_project_score FROM student s JOIN program p ON s.student_id=p.student_id ORDER BY p.last_project_score DESC;
+SELECT s.student_id,s.student_name,p.certificate_earned FROM student s JOIN program p ON s.student_id=p.student_id ORDER BY p.certificate_earned DESC;
+SELECT student_id,student_name FROM student WHERE graduation_year=2025;
+SELECT s.student_id,s.student_name FROM student s JOIN program p ON s.student_id=p.student_id WHERE p.language='.NET';
+SELECT s.student_id,s.student_name FROM student s JOIN program p ON s.student_id=p.student_id WHERE p.language='python';
+SELECT s.student_id,s.student_name FROM student s JOIN program p ON s.student_id=p.student_id WHERE p.language='c';
+SELECT s.student_id,s.student_name FROM student s JOIN program p ON s.student_id=p.student_id WHERE p.language='c++';
+SELECT s.student_id,s.student_name FROM student s JOIN program p ON s.student_id=p.student_id WHERE p.language='SQL';
+SELECT s.student_name FROM student s JOIN softskill sof ON s.student_id=sof.student_id WHERE sof.average_softskill BETWEEN 50 AND 60;

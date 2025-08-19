@@ -1,0 +1,501 @@
+placement_id,student_id,mark_interview_score,internship_completed,placement_status,company_name,placement_package,interview_rounds_cleared,placement_date
+113,252,22,1,Ready,Madan Group,300000,4,2020-06-12
+447,214,25,2,NotReady,Jani PLC,700000,4,2024-11-22
+463,351,60,2,Ready,Sibal Ltd,500000,5,2024-07-15
+452,214,83,1,Placed,Raval LLC,700000,1,2021-01-23
+416,283,84,9,Ready,"Sabharwal, Wagle and Dora",400000,2,2023-11-06
+74,27,32,4,Placed,Mahal-Agate,500000,1,2022-12-13
+381,266,95,1,Placed,Tank Group,500000,5,2022-08-04
+489,247,59,8,NotReady,Sharaf-Chaudhary,600000,5,2021-09-14
+377,183,11,1,NotReady,"Palla, Ahuja and Vyas",700000,3,2025-10-13
+212,78,6,5,NotReady,"Ramakrishnan, Krishna and Bail",600000,3,2024-08-08
+262,477,40,9,Placed,"Sarin, Kaul and Thaman",400000,2,2021-09-29
+187,299,12,10,Ready,Kapur and Sons,400000,1,2022-11-29
+125,425,50,4,Ready,Sur Ltd,400000,5,2023-03-01
+237,95,61,7,Ready,"Lall, Rajagopalan and Kata",300000,3,2021-09-11
+393,374,6,3,NotReady,"Mital, Kashyap and Magar",400000,4,2024-01-30
+472,215,51,6,NotReady,"Lanka, Patla and Sodhi",400000,4,2021-09-09
+25,301,60,6,Ready,Dyal Inc,700000,1,2023-05-14
+347,166,25,9,Ready,"Chhabra, Ramanathan and Edwin",300000,2,2024-01-28
+417,6,53,6,Placed,Narula LLC,500000,5,2023-02-15
+156,286,25,10,Ready,"Dalal, Taneja and Sanghvi",700000,4,2021-03-19
+486,224,17,7,Ready,"Prakash, Ramachandran and Narayanan",700000,3,2025-04-04
+468,270,56,1,Ready,Dora-Kala,500000,5,2022-12-07
+58,51,29,7,Placed,Kohli-Kala,600000,2,2022-02-20
+275,347,45,3,Ready,"Tella, Tella and Nagar",500000,2,2024-04-03
+53,212,72,6,Ready,Randhawa LLC,600000,1,2021-09-29
+471,257,94,1,Ready,"Kibe, Kashyap and Agarwal",300000,3,2020-07-06
+197,203,1,4,NotReady,Goswami and Sons,400000,2,2024-10-28
+118,458,77,1,Ready,Nagi PLC,300000,1,2021-12-24
+30,248,14,2,Placed,Konda-Mand,400000,4,2021-09-19
+307,216,92,10,Ready,"Bansal, Borah and Dubey",500000,5,2025-08-08
+54,339,23,1,Ready,Yohannan-Varma,600000,5,2022-08-05
+94,478,32,7,Placed,Baral and Sons,700000,1,2020-05-17
+220,418,50,9,NotReady,Zachariah-Bhandari,500000,1,2024-12-14
+482,98,1,5,Placed,Oak-Chaudhary,500000,5,2025-01-23
+274,91,63,7,Ready,Balan and Sons,600000,4,2022-03-03
+266,104,88,1,Ready,Sagar and Sons,400000,1,2021-04-25
+388,54,26,8,Ready,Yogi-Krishna,600000,3,2020-12-28
+166,77,92,1,Ready,Krishna Ltd,700000,5,2020-10-06
+282,94,87,8,NotReady,"Bhatti, Atwal and Taneja",500000,3,2022-01-01
+14,266,61,5,Ready,Bhatt-Vora,600000,5,2021-09-20
+394,272,30,8,Ready,"Shah, Mistry and Issac",300000,1,2024-02-02
+233,339,42,10,Placed,"Nagi, Dey and Rana",400000,4,2024-02-23
+362,492,62,3,Placed,Hari Ltd,500000,4,2021-04-18
+339,461,13,3,NotReady,Agate Inc,300000,1,2024-08-02
+288,15,58,6,NotReady,Sen-Yogi,400000,4,2025-08-07
+356,382,77,10,Placed,Purohit-Thaman,500000,1,2024-09-22
+155,486,35,4,NotReady,Pandya Inc,400000,5,2023-07-10
+132,86,34,10,NotReady,Pal LLC,500000,2,2023-09-15
+259,436,10,8,NotReady,Bhasin Group,600000,3,2024-12-05
+141,396,48,2,Ready,Gill-Parsa,300000,4,2022-09-26
+81,273,93,9,NotReady,Pal PLC,600000,1,2020-12-21
+256,500,18,7,Placed,"Butala, Gour and Luthra",400000,4,2024-07-24
+28,385,85,6,Ready,Deshpande-Joshi,400000,5,2024-12-21
+352,199,70,4,NotReady,"Pandit, Chandra and Hegde",400000,3,2021-11-22
+389,244,50,9,Ready,Munshi Group,600000,3,2020-04-15
+236,324,42,1,NotReady,Hans-Goyal,400000,1,2024-04-13
+369,77,58,9,Placed,Bansal Group,400000,5,2020-04-09
+78,379,97,9,NotReady,Kar and Sons,600000,1,2023-08-08
+412,283,30,2,Placed,Buch-Zacharia,400000,3,2024-06-21
+240,254,93,6,Ready,Ray LLC,300000,4,2024-07-26
+126,394,6,4,NotReady,Kunda and Sons,600000,1,2020-12-27
+60,30,11,8,Placed,Dugar-Soman,300000,5,2024-03-27
+250,171,58,2,Ready,"Dani, Mukherjee and Yohannan",700000,4,2023-01-28
+401,177,80,8,Placed,"Dani, Muni and Majumdar",500000,5,2020-06-02
+7,375,47,3,Ready,"Om, Butala and Pau",500000,4,2024-06-24
+360,486,37,2,Ready,Sabharwal Ltd,500000,3,2020-07-03
+329,61,61,1,Placed,Deep PLC,400000,1,2021-09-09
+24,209,33,7,Ready,Ramachandran-Narain,300000,2,2020-08-06
+196,481,37,3,Placed,Singh-Buch,400000,2,2020-07-18
+463,115,29,4,Ready,"Sama, Varma and Bajwa",400000,5,2022-07-29
+381,5,71,4,Ready,Bir and Sons,400000,3,2025-03-07
+246,33,27,7,Placed,"Sarna, Mahal and Behl",400000,3,2025-09-26
+498,292,98,5,Placed,Soman Ltd,400000,4,2020-07-17
+420,83,98,4,Ready,Muni-Dua,600000,3,2024-01-10
+86,204,44,1,Ready,Pai Group,700000,2,2025-08-25
+278,355,55,2,Placed,"Sharma, Subramanian and Baria",700000,4,2020-05-31
+133,455,20,2,Placed,"Bhasin, Kuruvilla and Saha",500000,2,2025-05-21
+54,59,40,8,NotReady,"Oza, Bhatia and Bhatti",300000,5,2025-09-01
+244,466,34,5,NotReady,Peri Ltd,700000,1,2022-06-15
+338,84,87,7,NotReady,"Choudhry, Bal and Sehgal",700000,4,2020-01-01
+179,412,31,1,NotReady,"Baria, Boase and Vaidya",500000,5,2024-11-12
+440,55,9,1,NotReady,"Kakar, Sarna and Rama",600000,2,2021-06-11
+481,43,6,8,NotReady,Mohanty-Wagle,500000,3,2024-07-14
+375,333,40,5,Ready,Nagy-Singh,600000,3,2020-10-08
+60,12,56,8,Ready,"Shah, Handa and Dyal",300000,5,2024-05-11
+281,247,54,3,NotReady,Jaggi Ltd,300000,2,2020-07-09
+346,87,69,3,NotReady,"Kale, Majumdar and Venkatesh",400000,2,2020-09-16
+23,81,88,3,Ready,"Bhatnagar, Sinha and Raval",500000,2,2021-08-28
+21,340,50,3,NotReady,Wadhwa-Tandon,600000,1,2025-02-01
+26,378,26,7,NotReady,Gara and Sons,500000,5,2022-08-02
+128,398,5,6,NotReady,Dugar-Wason,600000,4,2020-07-20
+100,254,73,4,Ready,"Dalal, Balakrishnan and Karnik",500000,3,2023-04-17
+477,480,35,10,Placed,Batta-Babu,700000,1,2023-06-15
+316,305,15,7,NotReady,"Shan, Kadakia and Thaman",500000,3,2020-11-25
+200,51,63,4,NotReady,Yadav-Yogi,700000,3,2021-11-06
+469,408,3,10,NotReady,"Nagar, Bumb and Contractor",500000,5,2020-06-20
+402,33,93,7,Ready,Chandran Inc,600000,5,2020-04-20
+325,98,10,2,Placed,"Joshi, Gandhi and Divan",500000,5,2020-05-11
+137,273,18,2,Ready,Krish LLC,600000,5,2022-09-21
+52,96,75,5,NotReady,Barad-Das,500000,2,2023-04-16
+355,153,77,8,NotReady,"Kashyap, Mander and Bail",300000,3,2021-12-20
+130,492,87,7,Placed,Jayaraman-Bhatia,600000,4,2025-08-29
+397,360,57,7,Ready,Nazareth Ltd,700000,4,2023-01-05
+61,205,47,3,Ready,"Chanda, Mukherjee and Chada",400000,4,2023-05-17
+393,94,76,9,Ready,Loke-Gopal,400000,5,2023-04-13
+85,279,70,8,Placed,Dyal-Gera,700000,2,2024-05-11
+455,330,28,7,Ready,Deol PLC,400000,3,2020-06-11
+457,330,24,5,NotReady,Garg-Bir,400000,3,2020-08-31
+137,210,74,5,Placed,Apte LLC,400000,2,2024-09-15
+335,145,37,2,NotReady,Chakraborty PLC,600000,2,2024-05-31
+62,236,10,9,NotReady,"Manda, Golla and Sekhon",500000,2,2020-09-29
+356,172,24,4,Placed,"Dugal, Buch and Golla",600000,4,2022-04-13
+356,471,81,2,Ready,"Lad, Bhagat and Bains",300000,1,2021-06-09
+427,106,69,7,Ready,Bhakta PLC,700000,1,2024-03-29
+51,173,12,2,Ready,Palan Ltd,600000,1,2021-12-11
+239,387,77,7,NotReady,Oommen-Sinha,500000,1,2020-12-18
+236,207,24,6,Placed,Vyas-Loke,600000,4,2024-12-22
+57,460,99,10,Ready,"Ramachandran, D’Alia and Sami",500000,1,2025-11-07
+248,464,84,7,Placed,"Singh, Sampath and Anand",700000,2,2023-07-04
+304,370,73,1,Ready,Bhandari-Singhal,300000,4,2020-09-23
+311,85,43,2,NotReady,"Iyengar, Misra and Wali",300000,2,2021-10-25
+83,268,62,9,Ready,Rai-Lal,500000,1,2021-11-13
+42,474,11,5,Ready,Krishnamurthy-Parekh,700000,5,2022-07-05
+74,6,17,10,NotReady,Talwar PLC,600000,2,2023-09-19
+193,6,60,6,Ready,Bhat PLC,300000,3,2023-08-24
+259,195,87,4,Placed,Dayal and Sons,500000,4,2024-08-12
+301,206,14,7,Placed,"Sawhney, Mall and Walia",600000,2,2024-02-18
+101,190,74,5,Ready,Varghese Ltd,700000,4,2022-06-29
+132,361,62,9,Placed,Bhardwaj Inc,500000,5,2024-02-29
+75,333,70,8,Placed,"Sridhar, Loyal and Tiwari",500000,4,2021-09-30
+478,248,47,3,Placed,Mitra-Shere,400000,1,2022-08-16
+421,450,88,1,NotReady,Char-Mangal,500000,2,2021-04-10
+73,362,50,5,NotReady,Khurana PLC,500000,4,2025-09-28
+457,248,98,6,Placed,"Oommen, Pal and Pathak",600000,3,2024-12-22
+304,118,8,7,Placed,Mukhopadhyay Inc,600000,5,2021-05-12
+448,8,28,10,Placed,Doshi-Jayaraman,300000,5,2023-06-01
+21,233,81,7,Ready,Kapur-Jani,400000,1,2022-03-20
+388,61,67,1,Ready,Vala and Sons,300000,4,2021-04-16
+223,153,56,1,Placed,Sehgal Inc,300000,2,2025-01-18
+181,429,71,3,Placed,"Mannan, Verma and Kalita",600000,4,2024-02-17
+29,30,31,5,NotReady,Natt LLC,300000,2,2021-04-08
+55,399,100,9,NotReady,"Shukla, Chanda and Pau",700000,1,2023-11-22
+480,396,5,7,Placed,Dhillon-Pau,300000,3,2025-02-09
+152,288,29,1,Placed,Sampath and Sons,400000,4,2023-03-08
+80,153,50,2,NotReady,Din-Sarin,700000,4,2021-12-05
+86,259,34,7,Placed,"Borde, Acharya and Bandi",700000,5,2023-12-15
+390,386,15,10,Ready,Murty-Bala,400000,1,2023-06-24
+313,427,78,5,NotReady,Mannan-Raghavan,600000,1,2021-10-01
+259,302,64,8,Ready,"Samra, Luthra and Bhatti",300000,3,2021-05-04
+492,235,22,9,Placed,Dara and Sons,500000,3,2024-06-04
+184,126,90,7,NotReady,"Kalita, Dass and Pau",700000,5,2024-09-03
+136,426,33,9,Ready,Dalal-Sethi,700000,4,2020-06-27
+17,150,90,7,Ready,"Dhar, Krishnamurthy and Yohannan",600000,4,2021-06-24
+220,197,7,10,Ready,Vora-Sani,400000,1,2020-04-14
+487,347,31,3,Placed,Toor and Sons,300000,3,2024-03-03
+133,5,76,1,Ready,Chad and Sons,300000,1,2023-12-06
+289,477,76,5,Ready,Buch Inc,500000,5,2021-05-07
+269,86,62,1,Placed,Master Inc,600000,4,2022-12-15
+217,253,41,6,Ready,Narula Inc,300000,5,2023-03-02
+405,420,52,10,NotReady,Subramanian-Loke,500000,3,2025-03-09
+431,250,60,5,Ready,Khanna-Dhingra,400000,4,2023-12-07
+379,6,81,3,Placed,"Singhal, Varkey and Char",700000,4,2024-02-05
+283,340,8,10,Ready,"Iyer, Taneja and Sunder",600000,2,2020-12-12
+305,454,6,6,Placed,Batra-Ratta,400000,3,2020-12-14
+169,80,64,1,Ready,"Vohra, Kashyap and Ganesan",700000,1,2023-06-23
+117,191,20,6,Ready,Mittal Ltd,500000,5,2025-08-27
+409,273,42,8,Ready,Cherian Inc,300000,5,2025-08-11
+487,409,76,6,NotReady,Ramanathan-Wagle,400000,3,2023-08-01
+286,199,56,1,Ready,"Peri, Dey and Venkataraman",500000,1,2020-03-20
+102,125,65,6,Placed,"Tara, Konda and Balan",400000,4,2021-03-27
+468,137,16,9,NotReady,Banik-Shukla,300000,2,2023-01-03
+147,150,36,1,Placed,Kakar-Mohan,700000,1,2023-04-01
+473,404,46,9,Placed,Sengupta-Bandi,700000,1,2025-11-14
+351,177,57,8,NotReady,Dave-Chakrabarti,700000,1,2025-05-07
+331,406,11,5,NotReady,Apte-Agarwal,300000,3,2022-11-19
+269,188,16,9,NotReady,"Bhagat, Krishna and Walia",700000,4,2025-10-16
+53,409,93,5,Placed,"Mohanty, Barad and Balan",400000,2,2020-05-06
+465,243,25,1,NotReady,Kohli Group,400000,4,2025-09-08
+495,2,91,1,Ready,Menon-Mutti,600000,5,2023-10-09
+487,28,9,7,Placed,Nagi-Dara,700000,1,2020-09-28
+327,79,21,1,NotReady,"Korpal, Butala and Sahota",400000,5,2022-05-15
+297,346,77,4,Ready,"Varughese, Sastry and Seth",400000,3,2021-11-21
+355,451,94,5,NotReady,Sagar-Issac,400000,3,2021-10-14
+287,324,80,4,Placed,Gade-Rajagopalan,700000,1,2020-02-13
+460,416,66,7,Ready,"Narang, Som and Shere",700000,2,2020-07-25
+27,207,11,6,NotReady,"Kashyap, Kanda and Varkey",700000,2,2023-01-04
+297,255,31,7,Ready,Sarma-Parmer,700000,3,2024-01-22
+436,58,84,3,Placed,Master PLC,300000,1,2022-10-02
+80,306,4,9,Placed,Nagar-Dave,500000,5,2020-10-03
+317,54,96,2,NotReady,Krishnan-Ramanathan,600000,5,2024-03-01
+407,202,68,6,NotReady,"Lad, Bhakta and Bawa",600000,4,2023-04-07
+250,102,36,5,Placed,Mahal-Minhas,600000,4,2024-07-27
+430,219,69,9,Ready,Joshi-Ganesan,500000,5,2024-01-18
+342,82,40,5,NotReady,"Chatterjee, Dasgupta and Dugal",600000,4,2024-10-03
+469,130,24,6,Placed,Mohan Group,300000,2,2022-09-18
+459,480,86,6,Ready,"Narain, Sandhu and Sen",300000,2,2021-07-24
+421,214,71,9,Ready,Sahni and Sons,500000,1,2025-01-17
+72,44,91,3,Ready,Ahluwalia-Date,700000,1,2020-06-20
+269,282,39,3,Placed,Mitter LLC,600000,2,2022-12-31
+340,212,95,6,Ready,Panchal-Iyengar,700000,5,2021-11-02
+379,496,80,9,NotReady,Choudhury-Chad,600000,4,2023-11-27
+462,182,62,10,NotReady,Mitter LLC,500000,5,2024-09-04
+390,236,98,8,NotReady,"Gokhale, Bhatnagar and Pandey",300000,4,2021-10-11
+334,428,63,2,Ready,Rajagopal-Wagle,700000,1,2022-01-12
+390,285,84,9,Ready,Ray LLC,500000,1,2020-03-16
+427,331,66,9,Placed,Bava-Palan,600000,3,2020-04-15
+153,140,91,1,NotReady,"Ahluwalia, Narula and Merchant",600000,2,2022-11-22
+346,21,5,1,Placed,Munshi PLC,300000,2,2024-02-11
+280,299,50,9,NotReady,Krish PLC,300000,1,2021-05-06
+46,247,13,7,Placed,"Srivastava, Panchal and Lata",500000,5,2022-12-11
+183,389,4,7,Placed,Goswami Group,500000,4,2022-09-03
+172,338,89,4,NotReady,"Ramesh, Sibal and Narasimhan",500000,1,2021-08-19
+450,341,91,7,Placed,Raja-Vasa,600000,1,2022-10-19
+262,101,96,3,NotReady,Vohra Inc,600000,2,2022-12-31
+117,355,66,1,Ready,Gulati Group,500000,4,2020-01-29
+103,456,48,2,NotReady,Agate and Sons,400000,1,2024-10-31
+233,228,64,1,NotReady,Gara-Jha,400000,5,2021-01-22
+79,447,80,2,NotReady,Narang and Sons,300000,4,2023-10-29
+195,332,36,10,NotReady,Deol LLC,700000,5,2023-06-08
+219,226,15,1,NotReady,Kunda and Sons,700000,1,2023-01-15
+165,271,31,4,NotReady,"Boase, Sule and Bava",300000,1,2023-01-01
+322,45,54,4,Placed,Parsa LLC,600000,2,2020-03-19
+24,13,51,5,Ready,Golla-Ahluwalia,600000,5,2023-06-04
+352,317,83,8,NotReady,Balakrishnan-Mahajan,600000,2,2020-01-02
+131,439,71,10,Ready,"Patil, Pradhan and Jayaraman",500000,2,2023-05-11
+297,293,10,9,Placed,"Naidu, Edwin and Madan",500000,2,2024-05-09
+294,3,8,1,Placed,Apte Ltd,400000,3,2021-01-17
+170,61,72,3,NotReady,Edwin Ltd,300000,1,2022-11-22
+250,140,96,2,Ready,"Ghose, Bassi and Pingle",600000,2,2024-10-07
+281,187,12,9,Ready,Ahluwalia-Dutta,600000,2,2021-09-10
+20,286,58,6,NotReady,Badami Inc,700000,5,2021-11-30
+414,470,27,9,Ready,Parmer-Bassi,300000,3,2021-12-28
+169,268,33,6,Placed,Dhar-Kara,500000,1,2022-12-17
+339,14,43,10,Ready,Mangal LLC,400000,4,2021-11-17
+33,442,72,3,Placed,"Vohra, Kuruvilla and Patel",700000,1,2021-04-16
+392,356,79,9,Placed,Rajagopal PLC,600000,3,2020-01-14
+75,116,20,4,Placed,Varma PLC,700000,4,2021-03-08
+317,308,53,9,Placed,Uppal LLC,700000,5,2021-06-28
+398,117,73,3,Ready,Nagarajan-Sengupta,400000,4,2022-07-09
+351,461,46,3,Ready,"Mahajan, Parikh and Chacko",700000,5,2025-05-21
+455,395,47,8,Placed,Misra-Gupta,600000,5,2022-01-26
+145,158,15,2,Placed,Peri-Chokshi,500000,1,2022-08-24
+318,25,7,9,Ready,"Rao, Anand and Choudhury",600000,3,2025-05-19
+334,93,29,6,Ready,"Goda, Venkatesh and Magar",300000,3,2024-12-22
+397,370,60,5,Placed,Zachariah-Hayre,400000,3,2025-11-24
+264,179,85,2,Ready,"Mall, Chandra and Solanki",500000,5,2025-01-09
+258,88,98,8,NotReady,Barman-Bajwa,300000,1,2023-11-04
+463,303,15,10,NotReady,Varkey-Sani,500000,2,2024-01-26
+216,468,61,5,NotReady,Chakrabarti Group,500000,1,2023-09-15
+435,458,67,4,Placed,Yohannan-Dhar,600000,2,2024-12-07
+309,149,40,3,NotReady,"Mandal, Kunda and Biswas",400000,3,2021-05-21
+496,1,2,6,Placed,Krishnan PLC,500000,4,2021-10-31
+374,309,67,8,Ready,Chad-Sura,300000,5,2020-09-27
+385,149,41,9,NotReady,Dyal-Bains,600000,4,2022-09-18
+230,117,77,8,Ready,"Kulkarni, Garg and Upadhyay",700000,2,2024-05-23
+195,288,36,6,NotReady,Patla-Sule,700000,2,2025-07-13
+391,51,13,2,Placed,Ray and Sons,400000,1,2024-05-09
+299,231,19,6,Placed,"Dora, Ranganathan and Savant",700000,5,2024-03-31
+220,73,45,4,Placed,Subramaniam-Datta,700000,4,2025-02-07
+277,268,2,6,NotReady,Bhatia Ltd,500000,1,2021-02-24
+152,241,27,10,Ready,Peri Ltd,600000,5,2021-09-18
+286,294,3,3,Ready,Sheth Inc,400000,2,2020-08-08
+146,128,22,6,Placed,Khosla LLC,400000,4,2024-08-23
+220,338,76,6,Ready,"Lala, Ahluwalia and Prabhu",700000,2,2024-08-30
+271,175,78,8,Placed,Batta Inc,700000,5,2023-01-12
+45,458,4,7,Ready,Lata Group,700000,4,2022-06-15
+44,459,30,5,Placed,Divan LLC,300000,5,2020-05-12
+279,112,18,5,NotReady,Naik and Sons,600000,4,2021-01-24
+60,47,22,3,Placed,"Bail, Brahmbhatt and Ratta",300000,2,2024-02-26
+203,44,79,10,Placed,Shroff Group,400000,3,2020-10-08
+242,359,5,9,NotReady,Divan-Dewan,600000,4,2024-11-07
+245,78,35,9,Placed,Uppal and Sons,700000,4,2020-12-06
+281,330,39,7,NotReady,Boase PLC,700000,5,2024-08-27
+357,192,15,7,Placed,Pall LLC,500000,1,2022-10-20
+391,282,39,6,Placed,Parekh-Luthra,700000,2,2022-05-20
+34,477,27,10,Placed,Raghavan-Karnik,600000,4,2023-08-23
+273,266,37,1,Ready,Hayre PLC,600000,5,2021-11-02
+217,51,88,6,Placed,Badal Group,600000,1,2023-09-19
+89,303,31,10,Ready,Kashyap-Dube,500000,2,2025-04-09
+418,271,58,10,Ready,"Patel, Datta and Soman",400000,4,2025-03-13
+285,20,10,10,Placed,Chaudhari-Dey,600000,3,2024-02-20
+255,476,48,6,NotReady,"Sarkar, Tripathi and Shere",700000,2,2022-04-30
+204,116,91,10,Placed,Devi Group,500000,5,2022-09-01
+416,271,6,2,NotReady,Bassi Inc,700000,1,2022-08-20
+239,489,54,2,NotReady,Bala PLC,300000,1,2025-07-21
+218,64,98,10,Ready,Comar-Bandi,300000,5,2021-11-08
+395,102,6,1,Ready,Parmer LLC,500000,2,2022-04-05
+7,402,52,3,NotReady,"Sethi, Kaur and Dhillon",400000,2,2022-07-28
+70,428,1,4,Ready,Vala-Naik,400000,2,2022-12-27
+389,288,57,9,NotReady,"Nigam, Muni and Dhar",500000,2,2022-11-05
+107,325,27,9,Placed,"Hayer, Borah and Kumar",300000,4,2025-07-18
+54,308,98,10,Placed,"Oza, Jha and Saraf",600000,1,2020-02-12
+262,348,72,7,NotReady,Gara Inc,500000,1,2022-06-04
+131,109,39,9,Ready,"Hayer, Butala and Doctor",400000,3,2020-12-09
+23,15,61,4,Ready,Kade Ltd,500000,1,2021-10-03
+256,150,73,3,NotReady,"Iyengar, Murthy and Walia",600000,1,2024-08-05
+163,108,21,5,Placed,Kanda-Khanna,400000,5,2025-04-13
+246,440,31,6,NotReady,"Rajan, Swaminathan and Basu",500000,2,2022-02-01
+138,302,59,2,Placed,Joshi-Pillai,400000,2,2022-01-09
+179,309,87,5,Ready,Dugar-Sundaram,300000,4,2021-01-28
+464,297,17,9,Ready,Sarkar Group,600000,3,2020-09-23
+157,354,33,6,Placed,Mital-Dhillon,300000,4,2021-01-24
+173,464,3,2,Placed,Hayer LLC,400000,3,2022-01-04
+41,329,50,8,Placed,Bath LLC,700000,1,2021-06-22
+369,165,34,7,Ready,Luthra-Tata,400000,3,2022-07-22
+382,164,63,9,NotReady,Datta-Naik,300000,3,2020-09-18
+335,350,58,1,NotReady,Kibe Inc,600000,4,2020-03-17
+65,366,47,6,Ready,"Bhat, Narula and Bhandari",600000,5,2021-06-02
+33,35,68,2,Ready,"Chaudhary, Venkatesh and Dubey",700000,1,2021-03-01
+385,161,80,3,Placed,"Ram, Dua and Mody",600000,2,2023-12-12
+27,55,28,7,Placed,Thaker Ltd,400000,2,2024-04-20
+271,177,17,8,Placed,Choudhury LLC,700000,1,2021-08-28
+289,229,42,1,Ready,Agarwal LLC,500000,3,2025-04-08
+75,142,82,10,Ready,"Ramachandran, Apte and Desai",500000,4,2022-12-01
+233,57,86,4,Ready,"Baria, Krish and Nadig",300000,2,2024-01-19
+419,342,71,3,Ready,Dave-Prasad,600000,5,2021-01-23
+446,87,93,4,Ready,"Ben, Thaman and Pathak",400000,5,2021-08-16
+354,381,58,5,Ready,Boase-Master,500000,5,2024-07-30
+286,273,70,3,Ready,Saini Ltd,600000,3,2025-06-11
+352,341,12,2,Placed,Lalla Ltd,500000,4,2024-07-13
+388,288,80,3,Placed,"Bala, Butala and Sethi",400000,4,2022-06-24
+416,375,49,7,Ready,Virk-Krishnamurthy,500000,5,2023-04-19
+63,348,19,4,NotReady,Ramesh Inc,600000,5,2020-02-24
+463,434,11,1,Placed,Chandran-Mistry,700000,4,2023-01-26
+267,61,13,2,Placed,Sarraf and Sons,700000,3,2024-07-11
+84,87,65,7,Ready,Banik-Arya,600000,4,2024-09-03
+402,60,96,6,Placed,"Chaudhry, Taneja and Mukhopadhyay",600000,2,2022-08-21
+28,153,91,8,Placed,Pingle-Shan,300000,1,2020-01-04
+137,204,16,3,NotReady,Upadhyay-Mishra,300000,3,2024-05-12
+372,249,7,3,Ready,Bath-Yadav,600000,4,2025-03-14
+296,67,97,5,Placed,Contractor PLC,700000,1,2022-12-29
+205,215,12,5,Ready,Vig-Chaudhari,700000,4,2020-11-13
+135,463,22,2,Ready,"Sengupta, Pathak and Saran",300000,3,2020-08-09
+90,422,21,3,Placed,Devan-Rattan,500000,2,2020-09-03
+427,250,82,2,Placed,"Venkatesh, Sha and Chana",400000,2,2024-01-28
+494,313,59,6,Placed,"Yohannan, Rana and Bala",400000,5,2024-12-29
+17,249,40,3,NotReady,"Bansal, Lanka and Savant",300000,4,2024-02-12
+268,370,93,4,Ready,"Maharaj, Gera and Ganguly",300000,5,2024-02-06
+52,75,3,6,Placed,"Bains, Deol and Kamdar",500000,4,2021-09-18
+316,39,47,1,Placed,Lata LLC,300000,2,2025-10-14
+317,179,29,6,Ready,"Oza, Mohan and Singh",500000,1,2024-01-16
+77,167,98,6,Placed,"Pathak, Narayanan and Dalal",300000,5,2023-08-06
+300,189,46,8,Placed,Vohra Inc,500000,4,2022-07-23
+315,139,57,10,Ready,Kapur-Thakur,600000,5,2022-04-18
+88,336,4,8,Placed,"Mukhopadhyay, Lad and Munshi",400000,1,2022-12-14
+308,478,40,4,NotReady,"Dhawan, Varma and Ganesan",700000,5,2023-03-18
+111,412,46,9,Ready,Ratta Ltd,600000,5,2023-07-31
+138,35,13,9,Placed,"Ravel, Bir and Sahota",300000,5,2022-05-24
+74,85,95,5,Placed,"Parsa, Sachdeva and Narang",600000,4,2025-04-13
+4,294,91,5,NotReady,Hari-Barad,600000,3,2024-11-11
+30,117,17,5,NotReady,"Venkataraman, Rama and Sant",300000,4,2025-12-03
+215,422,77,10,Placed,"Mitter, Anne and Keer",700000,2,2024-04-30
+26,103,71,3,Ready,"Varkey, Bhattacharyya and Saini",700000,3,2025-10-15
+345,79,84,8,NotReady,Sandhu-Konda,700000,5,2025-06-17
+393,63,97,6,Placed,Sagar Ltd,500000,3,2020-08-21
+414,331,56,3,NotReady,Bera and Sons,700000,1,2023-08-08
+159,319,34,1,Ready,More-Sarkar,700000,5,2020-02-08
+244,311,2,9,Ready,Kurian-Chanda,400000,4,2022-05-11
+27,413,88,5,Placed,Sem LLC,400000,1,2022-01-12
+206,469,36,8,NotReady,Srivastava-Batra,600000,5,2022-08-21
+317,188,90,9,Placed,"Arora, Nayak and Tak",400000,3,2022-03-10
+345,198,18,2,Ready,Khalsa-Kunda,400000,5,2020-05-13
+388,285,52,2,NotReady,Agrawal-Korpal,500000,3,2020-06-06
+144,4,69,3,Placed,Patel-Shukla,600000,2,2022-06-20
+491,191,59,10,Ready,"Kapoor, Dhingra and Ratti",300000,3,2024-02-19
+128,158,2,8,Ready,Murty Group,600000,5,2023-01-15
+237,350,17,6,Ready,Johal LLC,600000,3,2025-10-09
+382,7,55,9,Placed,Ravel-Memon,500000,2,2020-06-20
+243,350,7,2,Placed,Dutt Inc,600000,1,2024-06-05
+100,40,49,3,Placed,Kothari-Kari,300000,5,2025-10-02
+418,460,60,5,Ready,Dhingra Ltd,300000,1,2024-02-07
+320,129,36,2,Placed,Bahl LLC,700000,3,2022-10-08
+408,184,2,4,NotReady,"Garde, Misra and Samra",300000,1,2024-06-15
+475,37,34,5,NotReady,Chander LLC,600000,4,2022-08-13
+244,282,74,6,NotReady,Bora-Dhar,700000,4,2025-11-04
+271,143,15,10,Placed,"Bali, Sunder and Rajagopalan",500000,4,2023-09-29
+223,393,45,1,Ready,Patla-Narang,400000,3,2025-11-21
+174,329,14,8,Placed,Yohannan-Nagi,700000,4,2022-08-16
+310,67,58,10,NotReady,Rai and Sons,600000,5,2021-06-08
+364,421,58,8,Placed,Peri-Vala,700000,4,2021-05-01
+419,388,3,9,NotReady,Chada-Pandya,400000,2,2021-02-12
+109,284,34,9,NotReady,"Dutta, Bora and Borah",400000,4,2023-12-06
+265,191,82,6,NotReady,Saini Ltd,300000,2,2023-02-24
+327,439,48,7,Placed,Chokshi-Magar,300000,4,2023-11-11
+344,209,29,10,NotReady,"Palla, Krish and Konda",700000,3,2024-01-01
+245,197,55,2,Placed,Char-Agarwal,400000,1,2024-11-11
+491,439,5,6,NotReady,"Gour, Lata and Mahajan",500000,5,2021-09-23
+215,175,83,3,Ready,"Khurana, Modi and Bhattacharyya",700000,5,2023-03-12
+31,130,65,1,Ready,Chauhan Ltd,400000,3,2022-09-30
+442,72,14,3,NotReady,"Kadakia, Sen and Rajan",500000,2,2024-08-27
+184,362,16,6,Placed,Mohanty-Hora,300000,4,2023-04-29
+358,7,95,8,Placed,"Sani, Nanda and Agrawal",600000,2,2023-02-02
+160,394,27,4,Ready,Batra-Lala,500000,4,2021-02-12
+425,320,14,2,Placed,Prabhakar-Mangat,400000,3,2023-04-07
+215,254,62,9,NotReady,Bakshi and Sons,500000,4,2020-03-17
+188,367,21,8,NotReady,"Mukhopadhyay, Lata and Chhabra",500000,4,2020-10-06
+461,100,77,3,Placed,Mital PLC,400000,2,2022-02-28
+12,113,17,8,NotReady,Narain-Shanker,500000,3,2023-07-05
+35,57,76,2,NotReady,"Bobal, Parikh and Bahl",500000,5,2023-12-06
+418,331,76,10,Placed,Som and Sons,700000,1,2025-10-02
+274,267,20,10,NotReady,"Rout, Bhavsar and Misra",600000,4,2025-03-03
+34,75,85,6,Ready,Shenoy PLC,300000,5,2025-02-01
+120,138,88,2,Placed,Sawhney and Sons,300000,3,2024-09-18
+27,297,87,2,Ready,"Warrior, Bains and Hegde",600000,1,2021-06-15
+80,85,92,1,Placed,"Sood, Saha and Shukla",600000,3,2021-01-13
+115,345,94,9,Placed,Kunda LLC,700000,4,2021-04-07
+121,410,68,5,Ready,"Tailor, Oak and Karan",400000,2,2020-01-17
+189,134,72,1,Ready,Agate-Sundaram,400000,5,2020-02-17
+79,32,26,5,NotReady,Pall LLC,500000,3,2022-01-06
+205,400,53,6,Placed,"Subramanian, Rout and Ben",600000,2,2023-01-14
+428,77,23,7,Ready,Barman-Gill,500000,3,2023-10-25
+140,30,81,5,Placed,Sem-Puri,600000,3,2020-08-02
+393,151,8,7,Placed,Warrior and Sons,600000,4,2024-04-11
+159,256,85,2,Placed,Dhingra-Desai,300000,2,2022-04-29
+134,431,70,5,Placed,Tella LLC,500000,3,2020-02-29
+383,328,39,5,Ready,"Sidhu, Mahajan and Palla",500000,5,2021-01-28
+177,8,44,10,Ready,"Shankar, Gera and Hayer",700000,3,2025-01-14
+338,40,92,7,Placed,Devi and Sons,700000,2,2024-04-19
+82,123,47,10,NotReady,Sahni-Arora,500000,5,2023-02-09
+194,425,57,10,NotReady,Tank PLC,300000,1,2024-02-26
+33,452,96,3,Placed,Sood Group,500000,4,2021-04-17
+88,14,32,7,NotReady,Manda-Dua,400000,5,2023-09-20
+242,262,43,10,Ready,Sandal Ltd,600000,2,2025-07-25
+63,466,80,3,NotReady,Rattan-Pau,400000,4,2020-01-27
+51,457,68,4,NotReady,Swamy-Hari,600000,4,2021-04-18
+456,256,14,9,Placed,Banerjee-Gara,500000,4,2022-12-21
+270,426,3,3,NotReady,"Mani, Acharya and Palla",300000,1,2023-11-21
+138,180,20,9,NotReady,Venkataraman-Kaul,300000,5,2021-12-03
+397,92,57,4,Placed,"Kari, Krishnamurthy and Rout",700000,1,2023-06-28
+402,255,100,4,Ready,"Kanda, Arya and Salvi",700000,4,2022-09-17
+395,176,47,8,Placed,"Banerjee, Pai and Prashad",400000,5,2022-03-25
+359,312,50,6,Placed,Swaminathan-Menon,600000,4,2022-06-16
+386,363,85,2,Ready,"Lanka, Kanda and Chacko",500000,2,2021-02-24
+326,428,86,6,Ready,Yadav-Sahni,500000,3,2020-07-04
+383,450,71,2,Placed,"Singh, Murty and Kari",500000,1,2023-12-18
+238,72,26,6,Ready,"Mitter, Brar and Pathak",700000,3,2024-04-16
+45,153,50,4,Placed,Johal Ltd,600000,3,2023-04-23
+115,53,33,9,NotReady,Narula-Murthy,300000,4,2023-06-10
+474,420,88,4,NotReady,Lad-Misra,600000,5,2022-03-30
+449,439,10,2,NotReady,Dash Group,500000,3,2024-08-12
+180,283,46,2,Ready,Thaman Inc,500000,2,2025-07-17
+322,137,10,9,Ready,"Hari, Gupta and Kalla",700000,3,2021-09-26
+121,413,68,8,Ready,"Biswas, Chatterjee and Kadakia",600000,5,2022-07-07
+72,53,99,6,NotReady,Thaker-Bava,600000,2,2022-11-21
+41,219,85,9,Ready,"Agarwal, Vala and Walla",600000,4,2024-07-30
+74,121,19,9,NotReady,Bose-Parsa,500000,5,2025-04-18
+353,72,55,1,Placed,Bhalla LLC,600000,1,2022-11-20
+482,316,75,8,NotReady,"Barman, Date and Maharaj",400000,3,2020-10-05
+252,374,67,3,NotReady,"Korpal, Raghavan and Pant",700000,4,2022-06-11
+477,240,20,3,Placed,Chopra PLC,700000,5,2024-02-01
+33,267,43,9,Placed,Mandal-Sarkar,500000,2,2023-07-12
+12,496,88,1,Ready,"Nath, Talwar and Mall",400000,2,2024-08-05
+298,439,19,10,Placed,"Sane, Bhavsar and Saraf",500000,3,2022-02-28
+237,329,86,3,Placed,Viswanathan-Arora,600000,1,2024-10-31
+318,467,77,9,NotReady,"Bala, Chaudhari and Tank",500000,4,2022-06-29
+210,301,57,5,Placed,Venkatesh Inc,600000,2,2022-09-27
+22,197,43,5,Ready,Mishra PLC,500000,1,2023-12-04
+432,196,73,9,NotReady,Chander-Chokshi,700000,2,2022-01-22
+139,313,89,6,NotReady,Kota-Butala,400000,4,2022-07-15
+286,58,69,4,Ready,Agate Ltd,300000,3,2021-05-20
+159,201,24,7,Ready,Ray LLC,600000,2,2021-11-23
+262,450,12,5,Ready,"Venkataraman, Buch and Panchal",500000,4,2023-06-11
+171,483,15,6,NotReady,Morar-Randhawa,400000,4,2022-01-19
+357,55,85,10,Placed,Aggarwal-Mann,400000,2,2023-09-24
+120,371,94,9,NotReady,Puri-Johal,300000,3,2024-12-14
+358,481,64,9,Placed,"Gulati, Zacharia and Oak",500000,5,2025-11-04
+303,231,55,5,Placed,Bera-Chander,700000,4,2023-12-31
+426,397,15,3,NotReady,"Sarma, Tank and Dani",400000,1,2023-08-08
+53,68,46,5,Placed,Morar-Halder,500000,2,2021-04-04
+317,247,42,9,Placed,Barman LLC,500000,2,2021-01-24
+51,301,88,6,Placed,"Kannan, Soman and Bahri",500000,4,2025-04-08
+233,402,21,5,Ready,Shah Inc,600000,1,2023-02-01
+110,402,25,2,Placed,Dhaliwal Inc,400000,4,2025-04-29
+283,247,100,6,Placed,"Lad, Nadig and Lalla",600000,2,2024-06-19
+130,226,9,3,Placed,Mallick-Mani,600000,1,2024-12-31
+271,56,23,4,NotReady,Rana-Bawa,400000,1,2020-08-09
+484,105,14,10,Ready,"Solanki, Sura and Choudhry",400000,3,2022-06-29
+457,482,28,7,Ready,"Mallick, Dave and Deshpande",700000,1,2023-01-13
+162,188,46,8,Ready,"Brahmbhatt, Sharaf and Loke",600000,5,2023-09-01
+206,187,34,6,NotReady,"Narayan, Murthy and Lal",300000,3,2024-01-02
+69,403,91,9,NotReady,Amble-Shankar,300000,1,2021-04-11
+28,205,41,7,Placed,"Khatri, Shere and Bahl",500000,5,2021-03-02
+91,68,37,9,NotReady,"Bhat, Vala and Bal",700000,3,2021-05-07
+470,249,55,5,Placed,Sami-Vig,500000,5,2021-07-02
+64,277,2,2,Placed,Kanda and Sons,600000,5,2022-02-28
+175,483,19,4,NotReady,Gola and Sons,500000,2,2025-08-25
+298,500,42,7,Placed,"Gaba, Ravi and Iyer",700000,4,2021-07-27
+315,65,86,4,Placed,Trivedi-Balay,600000,4,2024-05-03
+331,188,53,7,NotReady,Deshpande and Sons,400000,1,2025-11-26
+111,214,8,1,Ready,Pant LLC,400000,3,2020-08-02
+426,246,69,4,NotReady,"Misra, Chopra and Batta",600000,2,2025-04-19
+234,47,85,4,NotReady,"Tata, Singh and Deep",500000,1,2021-07-21
+265,307,19,3,Placed,Bal Ltd,400000,5,2020-12-21
+160,356,74,9,Placed,Wali Ltd,600000,4,2020-03-30
+481,29,16,6,Placed,Shanker-Comar,700000,3,2021-07-19
+120,237,96,1,Ready,"Master, Thaman and Nagi",300000,1,2024-10-06
+245,50,80,9,NotReady,Rastogi Ltd,500000,5,2022-01-29
+500,242,48,3,NotReady,Rau PLC,600000,2,2022-06-18
+117,71,29,3,Ready,Chaudhari Inc,700000,5,2023-02-12
+346,136,46,3,Placed,"Rai, Tella and Babu",600000,1,2023-12-21
